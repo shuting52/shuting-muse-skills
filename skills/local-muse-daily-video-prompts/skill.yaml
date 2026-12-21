@@ -1,0 +1,3 @@
+name: muse-daily-video-prompts
+display_name: muse-daily-video-prompts
+description: 每天为 Muse 视频生成写一条不重复的中文提示词（跳舞、日常Vlog等），沿用“中文提示词（10.00秒）+人物/道具/场景/光线/机位/分镜/风格/音频/参数/负面提示词”结构，并记录历史防止重复。用户要 Muse 视频提示词、每日视频创意，或日常 routine 触发时使用。

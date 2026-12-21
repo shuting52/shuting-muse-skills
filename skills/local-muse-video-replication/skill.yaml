@@ -1,0 +1,22 @@
+name: local_muse_video_replication
+title: Muse 视频 1比1复刻
+description: 把一条爆款短视频拆成可直接放进 Meta Muse Video 的提示词包：机器量硬数、10%网格读坐标、按景别分流套模板、绕开5个实测硬坑；含女团团播与双屏连麦PK母版、ffmpeg拼屏血条。触发语：复刻视频、反推提示词、1比1复刻、爆款复刻、Muse复刻、按原片复刻、女团热舞、团播、双屏PK、直播间PK、拼屏。
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  needs_review: false
+  evidence_handles:
+  - message:0c09332f-fd2b-40b4-8761-a0cf2dc71074
+  - message:9cafddf3-cf0e-492a-8e5a-3907ee32ccef
+  - skill_inventory:local_muse_video_replication@7be1c2be8c8ebf9fa9ced4eafbee6881af74c6655bee754dcf60dcb098b6b622
+  - /home/hatch/workspace/custom-skills/local-muse-video-replication/SKILL.md
+  measurement:
+    proxy_metric_id: dance_replication_action_mismatch_report_rate
+    success_criterion: Within 14 days, every dance replication states the image to video motion ceiling before generating and reports a same timestamp amplitude, timing and background comparison before delivery, and zero deliveries claimed as matching draw a user report that the actions differ.
+    window_days: 14
+  rationale: 'Consolidation was considered first across the 19 learned skills. The portrait and prompt skills differ in direction and method, the video skills differ by trigger and template, and the Android and scope skills cover different surfaces, so no safe merge was found and no retirement batch is proposed. This update instead publishes the needs-review local_muse_video_replication skill at its inventory revision with one missing gate. On 2026-12-12 the user sent a dance original and photo (message:0c09332f-fd2b-40b4-8761-a0cf2dc71074), received a version presented as matching in action order, and corrected it with the actions do not match (message:9cafddf3-cf0e-492a-8e5a-3907ee32ccef). The rerun still had smaller amplitude, earlier arm wave timing and background drift, and only then was the ceiling stated that image to video cannot ingest the original motion data. The current skill text measures hard numbers and fixes a drifted output after the user spots it, but it has no pre-generation ceiling disclosure, no per 0.5 second amplitude and timing beat sheet, and no same timestamp output comparison before claiming a match. The added sections supply exactly those three checks while preserving the existing four step method. Rejected candidates keep attribution clean: android_compose_prepush already covers publishing the release before pointing the version file at it and verifying four ways, and its CI fetch update is inside its measurement window until 2026-12-26. muse_daily_video_generation block recovery was published 2026-12-11 and remains in its window. The six deterministic handoff suppression hypotheses target background cadence outside this loop, and the 58 terminal tool failures carry only call ids with no root cause detail.'
+  review_after: 2026-12-27T00:46:31.201736+00:00
+  reviewed_at: 2026-12-13T00:46:31.201736+00:00
+  run_id: sirun_db33796ed53644ddba1e4045e67470f9
