@@ -1,0 +1,4 @@
+interface:
+  display_name: "fantasy-极简杂志"
+  short_description: "把用户图片转译成 FANTASY 署名的 3:4 极简编辑出版海报"
+  default_prompt: "Use $fantasy-minimal-magazine to translate this image into a quiet 3:4 FANTASY minimal editorial magazine poster."

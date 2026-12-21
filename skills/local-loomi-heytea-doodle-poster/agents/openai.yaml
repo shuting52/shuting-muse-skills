@@ -1,0 +1,4 @@
+interface:
+  display_name: "喜茶风涂鸦海报"
+  short_description: "上传照片创作白底涂鸦海报，支持直接出图或交付可复制的改图提示词"
+  default_prompt: "使用 $heytea-doodle-poster 将我上传的照片制作成3:4白底涂鸦海报；没有图像编辑工具时提供完整改图提示词。"

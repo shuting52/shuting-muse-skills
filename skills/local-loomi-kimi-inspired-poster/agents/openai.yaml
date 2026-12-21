@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kimi Visual System"
+  short_description: "先确认海报封面或信息图PPT，再稳定输出 Kimi 视觉"
+  default_prompt: "Use $kimi-inspired-poster to confirm whether I need a poster/cover or an infographic/PPT visual, then create it in the corresponding Kimi-inspired branch."
