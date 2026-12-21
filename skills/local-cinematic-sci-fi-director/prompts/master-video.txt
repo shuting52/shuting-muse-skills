@@ -1,0 +1,14 @@
+Use the approved reference image as the visual anchor.
+Preserve the identity, proportions, costume, geometry,
+materials, lighting direction and environment.
+
+Perform one clearly defined primary action.
+Maintain smooth natural movement and realistic inertia.
+Use a controlled cinematic camera movement.
+
+Keep spatial continuity throughout the shot.
+Preserve all important details from first to last frame.
+
+Avoid sudden subject replacement, camera teleportation,
+unmotivated zooms, unstable textures, flickering,
+morphing or physically impossible movement.

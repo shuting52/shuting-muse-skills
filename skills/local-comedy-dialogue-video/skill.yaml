@@ -1,0 +1,10 @@
+name: local_comedy_dialogue_video
+title: Local comedy dialogue video
+description: AI 搞笑对话短视频全流程（双人一问一答，代表形态：无语律师 vs 离谱咨询者）：一句话选题 → 12-18句对话剧本 → AI角色图 → 中文双人配音 → ffmpeg合成字幕成片。当用户说写一集、再来一集、复刻这种搞笑对话视频时触发。
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

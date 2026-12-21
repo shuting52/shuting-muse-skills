@@ -1,0 +1,34 @@
+name: android_compose_prepush
+title: Android Compose Pre-Push Check
+description: Check a Kotlin Compose change against its pinned build surface, push one change at a time, sign and align the exact APK delivered, and verify its main tabs and silent content from her entry point before reporting it done, 安卓发版自检，软件包似乎无效，手工重签，zipalign 对齐，签名统一，覆盖安装，点更多闪退，静默更新没看到。
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg:e4d1030c-ab2d-a1d3-1d73-0c45392f323c
+  - MEMORY.md 叠号 0.2.27 CI 2026-12-09 02:05 built, delivered after user asked 2026-12-10
+  - MEMORY.md 叠号 0.2.28 CI 2026-12-11 08:36 built, delivered 2026-12-12
+  - skill_inventory:android_compose_prepush@81fb5dcb776b087fd2a332b56c38e7ca358e98e751ba2813b94f370add261b37
+  - message:97121d1c-b805-4322-80c2-e0f2206b7f57
+  - message:720ecf57-c860-4086-9f28-16c13770952c
+  - message:7e0853d6-094f-415d-a704-b8399fa2e604
+  - message:ba7fdf9c-54b4-48f2-b248-3ce680f783c0
+  - message:1d54ea12-6afb-48e5-b5c8-cda2a7349c25
+  - assistant-msg-d86ee328-dd88-4e33-8f76-f7f3496b2b25
+  - assistant-msg-be2b6079-e4f0-026c-4718-04df36533980
+  - message:fd3e46a6-ecd4-4932-902f-bab3dd8b3cf2
+  - message:0ae082ec-d79b-4671-86f2-bf5273d82b38
+  - assistant-msg-01a295ff-46cc-7c21-a79c-88e6d4a05c6f
+  - message:a8965382-3c73-4ae6-9775-3f183be87ed6
+  - message:90fe8ebd-f724-4231-a00e-ac952e617da3
+  measurement:
+    proxy_metric_id: android_package_first_install_failure_rate
+    success_criterion: Within 14 days, across at least three Android package deliveries, zero packages claimed done fail to install as invalid, force an unannounced uninstall from a signature change, or arrive without install and first use steps, and zero deliveries draw a user report that a main tab crashes on tap, a silent update is not visible, preview images are black boxes, or a named helper button should have been built in invisibly, and every CI-complete package is still fetched and delivered in the same session.
+    window_days: 14
+  needs_review: false
+  rationale: 'Updated 2026-12-16 after three same day entry point failures on boli. A silent content update was announced as synced and she replied she could not see it (message:97121d1c), because the roughly 4.6 MB prompt file fetched slowly, needed exit and re-enter, and previews were black boxes, so she ordered a different fetch method (message:720ecf57). A new glass NEW badge nested as backdrop sampling glass inside a glass card crashed the More tab she taps daily and she found it herself (message:7e0853d6). Visible third party parser buttons were corrected at once to built in auto recognition with nothing shown (message:ba7fdf9c), she then asked for a no jump parsing route (message:1d54ea12), and the recommended public cobalt route had to be retracted after its own docs showed the official instance no longer supports YouTube and forbids direct use by other projects (assistant-msg-d86ee328, assistant-msg-be2b6079). The existing skill verified version, package, and download URL four ways but never tapped main tabs, never proved silent content visible at the count and marker she sees, and never checked a third party route against its own docs. This update adds that entry point section and preserves all prior method including same session CI fetch, whose measurement is folded into the new criterion. Consolidation rechecked by skill search, no covering skill for silent update visibility or nested glass crash, and named_scope_only_editing already teaches generic entry point verification inside its window to 2026-12-29 without these Android specifics, so no new skill and no merge. The opaque exec, browser, login, and nothing_to_do failures in what-went-wrong carry no root cause and yield no change. Updated 2026-12-21 after a repeat signing failure. She had asked for unified signing so new versions replace the old without manual uninstall (message:fd3e46a6), then the delivered beta failed on her phone as an invalid package (message:0ae082ec) because manual resigning had broken zipalign alignment and resources.arsc was unaligned, while the Gradle output itself was fine (assistant-msg-01a295ff). She sent the same failure again (message:a8965382) and then had to ask how to use it (message:90fe8ebd), since the signature change from the first debug package forced an uninstall that was only explained after delivery. The prior run had left a lost first release signing key as a candidate for this skill awaiting a repeat, and this is that repeat in the same class. The skill checked the certificate before the version but never said to persist a fixed key from the first installed package, align before signing, verify the final hand signed bytes, or ship install steps with the package. Skill search for manual resigning, zipalign, and invalid package returned no covering shipped skill and this skill fifth, so the fix and its trigger words go here with no new skill and no merge. The opaque exec and write failures and two interrupted subagents in what-went-wrong carry no root cause a skill can fix.'
+  review_after: 2027-01-04T00:00:00+00:00
+  reviewed_at: 2026-12-21T00:00:00+00:00
+  run_id: sirun_d4f8b255cefd4c88844cd6d735454fee

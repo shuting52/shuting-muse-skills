@@ -1,0 +1,31 @@
+﻿项目,镜号,起始秒,结束秒,时长,帧数,画面,摄影,图片提示词,视频提示词,状态
+A,A01,0,2,2,48,石子撞击火星红土,100mm超微距,Dark basalt pebble above red Martian regolith.,Pebble impacts soil; fine grains follow ballistic arcs.,未生成
+A,A02,2,5,3,72,白色宇航靴落地,85mm低机位,White EVA boot beside the same dark pebble.,Boot compresses soil; camera slides sideways.,未生成
+A,A03,5,8,3,72,手套收紧,85mm局部特写,White glove and yellow sun shoulder patch.,Fingers tighten gently; slow camera push-in.,未生成
+A,A04,8,11,3,72,单脚跃起,35mm向上跟拍,"One EVA boot planted, one raised.",Supporting leg bends and pushes upward.,未生成
+A,A05,11,14,3,72,低重力腾空,50mm侧后方,Astronaut airborne against Martian ridges.,"Reach the jump apex, then descend naturally.",未生成
+A,A06,14,17,3,72,白色方格出现,50mm地面跟踪,White boot above an irregular mineral line.,Boot lands; track sideways to reveal a square.,未生成
+A,A07,17,20,3,72,俯拍跳房子,24mm垂直俯拍,Complete hopscotch grid and child astronaut.,One controlled hop; camera rises vertically.,未生成
+A,A08,20,23,3,72,孩子露出笑脸,85mm面部特写,MIA behind a transparent sealed helmet visor.,Head turns slightly; reflection reveals a smile.,未生成
+A,A09,23,27,4,96,火星家园全景,24mm超广角,Two children playing near a mature Mars settlement.,Pull back and rise to reveal the community.,未生成
+A,A10,27,30,3,72,石子再次抛起,100mm微距,White glove holding the original basalt pebble.,Release the pebble; end as it begins falling.,未生成
+B,B01,0,2,2,48,光学传感器启动,100mm微距,Cracked horizontal optical sensor.,Amber light activates with one subtle flicker.,未生成
+B,B02,2,5,3,72,损坏机械腿前进,低机位跟拍,Damaged front-left mechanical leg.,Mechanism completes one hesitant step.,未生成
+B,B03,5,8,3,72,独自穿越基地,24mm大全景,Tiny yellow robot in an abandoned outpost.,Robot slowly crosses the empty landscape.,未生成
+B,B04,8,11,3,72,仰望信标塔,仰拍,Robot beneath an enormous unlit beacon.,Sensor tilts upward; camera follows its gaze.,未生成
+B,B05,11,14,3,72,打开能源舱,机械特写,Weathered chest compartment and locking rails.,Protective panels open on functional hinges.,未生成
+B,B06,14,17,3,72,取出最后电池,85mm近景,Gripper holding a rectangular amber battery.,Pull battery outward along fixed rails.,未生成
+B,B07,17,20,3,72,电池插入信标,固定近景,Battery aligned with the beacon socket.,Insert battery; optical sensor fades to black.,未生成
+B,B08,20,23,3,72,信标点亮,逆光中景,Motionless robot below the navigation beacon.,Warm beacon light gradually illuminates robot.,未生成
+B,B09,23,27,4,96,万盏灯依次亮起,24mm升高,Dark navigation route and distant convoy.,Independent lamps illuminate sequentially.,未生成
+B,B10,27,30,3,72,车灯映入眼睛,100mm微距,Dark cracked optical glass with headlights.,Reflections sweep across inactive robot sensor.,未生成
+C,C01,0,2,2,48,机械夹爪闭合,微距,Three ceramic robotic fingers and a dark sphere.,Fingers close precisely around the sphere.,未生成
+C,C02,2,5,3,72,检测中心全景,24mm对称广角,Immense white inspection platform.,Lower sphere while camera retreats.,未生成
+C,C03,5,8,3,72,蓝色扫描光,微距环绕,Blue scanning beam across dark spherical shell.,Beam moves steadily across the surface.,未生成
+C,C04,8,11,3,72,保护层透明,推进特写,Oceans and clouds beneath transparent shell.,Reveal the miniature living Earth.,未生成
+C,C05,11,14,3,72,完整地球出现,正面中景,Detailed Earth between precision gripper fingers.,Make a subtle wrist inspection adjustment.,未生成
+C,C06,14,17,3,72,不合格警告,正面固定,Blank diagnostic panel beside Earth.,Red warning activates; keep display blank.,未生成
+C,C07,17,20,3,72,显示故障原因,诊断面板特写,Empty diagnostic display with red edge light.,Hold stable for post-production typography.,未生成
+C,C08,20,23,3,72,移向回收通道,俯拍后撤,Gripper carrying Earth toward a black chute.,Arm moves toward opening and pauses above it.,未生成
+C,C09,23,27,4,96,外星孩子救下地球,50mm中景,NOA reaching for the miniature Earth.,Release sphere into NOA hands; NOA looks back.,未生成
+C,C10,27,30,3,72,收藏柜揭示,广角拉远,NOA and transparent planetary collection cabinet.,Place Earth inside compartment and close cabinet.,未生成

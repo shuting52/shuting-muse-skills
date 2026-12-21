@@ -1,0 +1,10 @@
+name: local_ascs_free_proxy_node
+title: Local ascs free proxy node
+description: 用 ASCS Cloud 免费 IPv6 容器为用户本人自建 VLESS+WS+TLS（经 Cloudflare 隧道）+ Hysteria2 节点，并生成 Shadowrocket/v2rayN 可导入的订阅。适用于能操作浏览器和网页控制台的 AI 代理。触发语：自建节点、搭梯子、ASCS 免费节点、VLESS 节点。
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

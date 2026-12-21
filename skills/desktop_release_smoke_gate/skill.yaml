@@ -1,0 +1,28 @@
+name: desktop_release_smoke_gate
+title: Desktop Release Smoke Gate
+description: Prove a Windows desktop or installer release actually opens, runs its core mode, enforces license states, and survives install and in-app update before publishing it, for exe, installer, card-key, auto-update, and 发版 work, 桌面软件发版自检，卡密到期锁定，自动安装更新，打开闪退冒烟测试。
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:c2e60edf-e816-435c-a303-32f17e8661c9
+  - message:e37fadd0-561c-4f18-bb12-adf363182c5a
+  - message:41853d34-a1c8-498b-b882-61ee037a74d2
+  - message:63030053-0ada-40a4-a000-ad7336e4ce76
+  - message:6991ec61-4b01-436c-a666-9eff2606cbe2
+  - message:dab7169b-52d4-4f29-84fd-114a0314d3e0
+  - message:2c91a336-71a9-4d82-b50f-f2f9b9b79ba3
+  - message:ebfd907f-3554-4e9d-afe9-031880e03c1a
+  - message:18065370-e786-408a-b4a2-5a6b4817628d
+  - message:1289370e-e58d-486c-96fa-fdc2d359e8da
+  - message:a377e7c9-2ea7-477e-93e0-e2caa885c1a8
+  measurement:
+    proxy_metric_id: desktop_release_first_open_failure_rate
+    success_criterion: Within 14 days, zero desktop or installer releases claimed ready draw a user report that the app flashes and will not open, an expired license still runs, the shipped interface is the old one, or an update closes the old version without opening the new one, across at least three releases.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-15 the same release gate failed repeatedly on the Windows editing and card-key software. An installed build flashed and would not open (message:c2e60edf, message:e37fadd0) because a bulk rename made a dialog class inherit itself, which py_compile cannot catch, and two shipped versions carried it. An expired card still left the software fully usable (message:41853d34). A later build would not open at all (message:63030053), the card interface shipped unchanged (message:6991ec61), an update closed the old version and never opened the new one (message:dab7169b, message:2c91a336), and install popups appeared on every install (message:ebfd907f). The same day an input method shipped claiming 9-key support whose Chinese 9-key typing did not work, and the user killed the project on first real use (message:18065370). She also set the release gate twice, do not publish until told and hold pending while fixing (message:1289370e, message:a377e7c9). No existing skill covers this surface. android_compose_prepush is Android CI and APK verification inside its window to 2026-12-26, android_crash_diagnosis is unreproducible Android crashes, and named_scope_only_editing, updated 2026-12-15 and in its window to 2026-12-29, teaches generic scope and entry point verification without the desktop import smoke, license state, or installer and update lifecycle checks that failed here. Skill search for desktop release smoke and core mode testing found no covering skill, so one new managed skill is added and nothing is merged or retired.'
+  review_after: 2026-12-30T00:00:00+00:00
+  reviewed_at: 2026-12-16T00:00:00+00:00

@@ -1,0 +1,23 @@
+name: android_crash_diagnosis
+title: Android Crash Diagnosis
+description: Diagnose an Android app crash you cannot reproduce, and ship an instrumented diagnostic build first when no stack exists.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:f09b14a2
+  - message:6fcb6c87
+  - message:1dd27ce9
+  - assistant-msg-5dc1073f
+  - skill_inventory:android_compose_prepush@d4fa7247200d99f2525e21f255aac1ce823a9c82e693bfb16af832681265fa28
+  measurement:
+    proxy_metric_id: unreproducible_crash_diagnostic_first_rate
+    success_criterion: At least 80 percent of unreproducible Android crash reports in the window are answered first by a diagnostic build or a targeted log request, with zero builds labelled as a fix when no stack or reproduction exists.
+    window_days: 14
+  rationale: 'On 2026-11-13 the boli 1.2.30 crash was answered with two builds shipped as fixes without a stack or reproduction (1.2.31 clipboard and startup hardening, 1.2.32 swapping 29 glass calls on the new pages), and both still crashed; only the 1.2.34 diagnostic build added a crash log, on-disk breadcrumbs and a main-thread watchdog and labelled its Coil hypothesis as unproven. The same undiagnosed-crash pattern appears for the pickup-code app, whose flash-crash root cause stayed unconfirmed for lack of a real-device log. The existing android_compose_prepush skill, read in this run, covers pinned symbols, one push at a time and four-way release verification and never addresses crash triage, and skill_search found no skill covering native crash diagnosis. Consolidation was rechecked by reading the portrait trio and the daily video skill: female-portrait expands to one prompt, prompt-generator makes six varied prompts, image-prompt-reverse goes image to prompt, and daily video generation is a first-frame-first pipeline, so no safe merge exists. The Buildfyio cron failures are a known suspended-workspace state awaiting a support reply, and the memory and ideas recurring failures target system prompts outside this loop, so no proposal is made for those.'
+  review_after: 2026-11-28T00:49:15.974468+00:00
+  needs_review: false
+  reviewed_at: 2026-11-14T00:49:15.974468+00:00
+  run_id: sirun_2b159bd63e0c465abbb374b46e0f6a83

@@ -1,0 +1,2282 @@
+[
+ {
+  "dir": "android_compose_prepush",
+  "name": "android_compose_prepush",
+  "description": "Android Compose Pre-Push Check",
+  "category": "自研/系统学习",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 2,
+  "size_mb": 0.01,
+  "text_kb": 15,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "android_crash_diagnosis",
+  "name": "android_crash_diagnosis",
+  "description": "Android Crash Diagnosis",
+  "category": "自研/系统学习",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 2,
+  "size_mb": 0.01,
+  "text_kb": 5,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "desktop_release_smoke_gate",
+  "name": "desktop_release_smoke_gate",
+  "description": "Desktop Release Smoke Gate",
+  "category": "自研/系统学习",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 2,
+  "size_mb": 0.01,
+  "text_kb": 8,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "external_real_generation_routing",
+  "name": "external_real_generation_routing",
+  "description": "External Real Generation Routing",
+  "category": "自研/系统学习",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 2,
+  "size_mb": 0.01,
+  "text_kb": 7,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "face_swap_variant_discipline",
+  "name": "face_swap_variant_discipline",
+  "description": "Face Swap Variant Discipline",
+  "category": "自研/系统学习",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 2,
+  "size_mb": 0.01,
+  "text_kb": 6,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "grok_x_search",
+  "name": "grok_x_search",
+  "description": "X Search via Grok Build",
+  "category": "自研/系统学习",
+  "sub_skills": 1,
+  "files_total": 8,
+  "files_text": 7,
+  "size_mb": 0.03,
+  "text_kb": 31,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-active-learning-loop",
+  "name": "local-active-learning-loop",
+  "description": "轻量主动学习三层回路（Eric 教程第5/8篇本地落地，2026-12-14）：遇真缺能力时三路分诊→注册表优先找源→隔离扫毒→单页确认→账本计数（用满5次改满2次才升级成技能）→90天剪定。触发语：主动学习、学新技能、找现成工具、skill_guard、技能体检、周体检。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 4,
+  "files_text": 3,
+  "size_mb": 0.01,
+  "text_kb": 11,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-ad-restyler",
+  "name": "ad-restyler",
+  "description": ">-",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 15,
+  "files_text": 2,
+  "size_mb": 38.76,
+  "text_kb": 16,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-after-work-red-heel-transform",
+  "name": "local-after-work-red-heel-transform",
+  "description": "下班红色高跟鞋职业装变装视频",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 3,
+  "size_mb": 0.04,
+  "text_kb": 37,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-ai-ecommerce-video",
+  "name": "local-ai-ecommerce-video",
+  "description": "把一个产品变成一条可直接发布、可挂小黄车的 AI 电商带货短视频。覆盖定位、选品、脚本、素材、配音、剪辑、发布、复盘八段，全流程本地可跑、可批量复制。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 6,
+  "files_text": 6,
+  "size_mb": 0.02,
+  "text_kb": 19,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-animation-video",
+  "name": "local-animation-video",
+  "description": "用 Muse 做动画视频：Remotion / Motion Canvas / Manim 出成片，Motion / Anime.js / Shifty / TweenJS 做动效，Two.js / Konva / Lottie 做 2D，Three.js / Babylon.js / LUME 做 3D，Proton 做粒子，gifenc 出 GIF，Blender / Godot 做重型 3D 与游戏动画。触发语：动画视频、做动画、Remotion、Motion Canvas、Manim、做个动画视频。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 1,
+  "files_text": 1,
+  "size_mb": 0.0,
+  "text_kb": 2,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-ascs-free-proxy-node",
+  "name": "local-ascs-free-proxy-node",
+  "description": "ASCS 免费节点自建",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 3,
+  "size_mb": 0.02,
+  "text_kb": 16,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-character-turnaround-master-pro",
+  "name": "character-turnaround-master-pro",
+  "description": "三视图角色设定大师 PRO V3.0；上传人物参考图锁定身份一致性，生成 FRONT / SIDE / BACK 全身三视图 + 3x3 九宫格表情动作，输出中英双语完整 Prompt、Negative Prompt 与一致性质检。触发语：三视图、角色设定、character sheet、turnaround、九宫格表情。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 4,
+  "files_text": 4,
+  "size_mb": 0.02,
+  "text_kb": 21,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-cinematic-sci-fi-director",
+  "name": "cinematic-sci-fi-director",
+  "description": "Plan and produce original cinematic science-fiction short films, AI-generated videos, technology concepts, storyboards, cinematic image prompts, shot-by-shot video generation, FFmpeg editing, quality control and production budget management. 用于创作电影级科幻短片、科技广告、AI视频、 分镜脚本、角色设定、图片生成、视频生成、 后期剪辑、逐镜审核及预算管理",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 22,
+  "files_text": 22,
+  "size_mb": 0.06,
+  "text_kb": 59,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-clay-design-style",
+  "name": "app_design_skill",
+  "description": "APP设计Skill（v7）：真·视觉 DNA v4（可爱 3D 黏土风＋弥散渐变＋引导页 coach mark＋性别选择 8 版式＋集卡骨架＋付费订阅 9 版式＋关键词筛选 7 版式＋底部TAB 7 套图标＋卡片设计 8 版式，来自用户提供的 92 张正文截图实测 + 3 个通用组件）＋ ① 51 个通用组件的设计 Prompt 库，每个可直接投喂 AI 设计工具出稿；② 20 套风格变量（黏土/国潮/暗黑霓虹/极简奶油/复古港风/新拟态/手绘风/Bento格栅/液态玻璃/新丑风/千禧复兴/多巴胺/瑞士大字报/扁平插画/二次元插画/弥散渐变/暗黑街头/莫兰迪灰调/轻医疗/复古票据，每套配完整",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 130,
+  "files_text": 30,
+  "size_mb": 13.27,
+  "text_kb": 229,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-colab-rvc-singing",
+  "name": "colab-rvc-singing",
+  "description": ">-",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 6,
+  "files_text": 5,
+  "size_mb": 0.05,
+  "text_kb": 27,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-comedy-dialogue-video",
+  "name": "local-comedy-dialogue-video",
+  "description": "把一个选题变成一条可直接发布的 AI 搞笑对话视频。覆盖剧本、画面、配音、合成、发布五段，全部本地可跑、可批量复制。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 6,
+  "files_text": 6,
+  "size_mb": 0.02,
+  "text_kb": 17,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-dance-video-ref2v",
+  "name": "dance-video-ref2v",
+  "description": "Use when the user wants to create a short dance video whose dance style, tempo/speed and fluency match an uploaded or linked reference dance video, by first preparing dancer reference image(s) and then always generating the video with ref2v (reference-to-video); also use when the user asks to animat",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 17,
+  "files_text": 17,
+  "size_mb": 0.08,
+  "text_kb": 87,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-dasheng-blocked-video-generation-pivot",
+  "name": "local-dasheng-blocked-video-generation-pivot",
+  "description": "Handle a Blocked Video Generation",
+  "category": "Dasheng 大圣",
+  "sub_skills": 1,
+  "files_total": 2,
+  "files_text": 2,
+  "size_mb": 0.01,
+  "text_kb": 6,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-dasheng-de-ai-writing-check",
+  "name": "de_ai_writing_check",
+  "description": "去AI味自检：给 Aiden 写 X 帖子/文案交付前，先过四维检查（具体性、立场性、节奏感、信息增量）并按原则改写。Use before delivering any post copy, caption, or long-form draft for Aiden, and when he asks to 去AI味 / 改得像人话.",
+  "category": "Dasheng 大圣",
+  "sub_skills": 1,
+  "files_total": 2,
+  "files_text": 2,
+  "size_mb": 0.0,
+  "text_kb": 4,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-dasheng-fixed-character-segmented-video",
+  "name": "local-dasheng-fixed-character-segmented-video",
+  "description": "Fixed-Character Segmented Video",
+  "category": "Dasheng 大圣",
+  "sub_skills": 1,
+  "files_total": 2,
+  "files_text": 2,
+  "size_mb": 0.0,
+  "text_kb": 4,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-dasheng-free-api-second-brain",
+  "name": "free_api_second_brain",
+  "description": "免费 API 第二大脑：批量文案、快速翻译、第二意见、代码审查等可外包的文本活，优先调免费外部模型（Groq 已接通），省主模型词元；Gemini 已装但需付费才开。Use when a task is bulk/repetitive text work, a second opinion is wanted, or the user asks to use a free API / 外援 / 第二大脑.",
+  "category": "Dasheng 大圣",
+  "sub_skills": 1,
+  "files_total": 2,
+  "files_text": 2,
+  "size_mb": 0.0,
+  "text_kb": 3,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-dasheng-guided-local-software-setup",
+  "name": "local-dasheng-guided-local-software-setup",
+  "description": "Guided Local Software Setup",
+  "category": "Dasheng 大圣",
+  "sub_skills": 1,
+  "files_total": 2,
+  "files_text": 2,
+  "size_mb": 0.0,
+  "text_kb": 5,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-dasheng-long-prompt-cinematic-video",
+  "name": "long_prompt_cinematic_video",
+  "description": "Make cinematic slow close-up beauty/atmosphere videos with an ultra-detailed long prompt written as a director's storyboard plus physics-continuity spec. Use when the user wants a 电影感/氛围感 slow-motion-feel close-up, hair-and-fabric-in-wind shot, or asks for a 5000字提示词 style high-quality video. For 1:",
+  "category": "Dasheng 大圣",
+  "sub_skills": 1,
+  "files_total": 2,
+  "files_text": 2,
+  "size_mb": 0.01,
+  "text_kb": 6,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-dasheng-playable-toy-game",
+  "name": "local-dasheng-playable-toy-game",
+  "description": "可玩小游戏 · Playable Toy Game",
+  "category": "Dasheng 大圣",
+  "sub_skills": 1,
+  "files_total": 2,
+  "files_text": 2,
+  "size_mb": 0.0,
+  "text_kb": 2,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-dasheng-post-to-skill",
+  "name": "post_to_skill",
+  "description": "Aiden's standing pipeline for turning a good X post/tutorial into (1) his own original viewpoint post and (2) a working custom skill. Use when Aiden sends or picks a post from the Muse 采用窗口 and wants to learn it, post about it, and skill-ify it.",
+  "category": "Dasheng 大圣",
+  "sub_skills": 1,
+  "files_total": 2,
+  "files_text": 2,
+  "size_mb": 0.0,
+  "text_kb": 4,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-dasheng-real-person-video-prompts",
+  "name": "real_person_video_prompts",
+  "description": "真人视频提示词分类与写法：自拍Vlog、男友POV、复古、时尚特写、电影剧情、换装转场、纪录片、舞蹈、东方美学。Use when Aiden asks 做真人视频、美女视频、自拍/街拍/Vlog感视频，或要按分类选真人视频提示词结构。",
+  "category": "Dasheng 大圣",
+  "sub_skills": 1,
+  "files_total": 2,
+  "files_text": 2,
+  "size_mb": 0.01,
+  "text_kb": 6,
+  "license": [],
+  "source_urls": [
+   "https://github.com/museaigen/awesome-muse-prompts"
+  ],
+  "sub": []
+ },
+ {
+  "dir": "local-dasheng-video-remake-1to1",
+  "name": "video_remake_1to1",
+  "description": "Remake a viral reference video 1:1 with Muse video generation. Measure hard numbers first (duration, cuts, coordinates, beats), pick the prompt tier by shot type, avoid the five engineering pitfalls, segment and stitch. Use when the user sends a reference video and wants the same video with a swappe",
+  "category": "Dasheng 大圣",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 3,
+  "size_mb": 0.02,
+  "text_kb": 16,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-dasheng-viral-video-remake",
+  "name": "local-dasheng-viral-video-remake",
+  "description": "Viral Video Remake",
+  "category": "Dasheng 大圣",
+  "sub_skills": 1,
+  "files_total": 2,
+  "files_text": 2,
+  "size_mb": 0.01,
+  "text_kb": 7,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-douyin-open-cli",
+  "name": "douyin-open-cli",
+  "description": "使用 douyin-open-cli 完成抖音开放平台扫码授权、作品列表与文本查询、收藏作品查询，以及 CLI 帮助和版本管理；不用于抖音内部研发平台或任意第三方 CLI。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 5,
+  "files_text": 5,
+  "size_mb": 0.03,
+  "text_kb": 31,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-dreamina-canvas-cli",
+  "name": "dreamina-canvas-cli",
+  "description": "通过即梦（dreamina-canvas）完成图片、视频、音频与 3D 模型创作及即梦画布管理，涵盖授权、生成、编辑与结果交付，支持文生图、图生图、文生视频、多模态参考视频、首尾帧视频、智能配音、音乐生成、文生 3D 与图生 3D。用户提出图片、视频、音频、3D 模型、影视或短剧等创作需求，或明确提到即梦、Dreamina、上传参考素材或查看生成进度时，先阅读此 Skill。",
+  "category": "其他本地安装",
+  "sub_skills": 3,
+  "files_total": 27,
+  "files_text": 27,
+  "size_mb": 0.31,
+  "text_kb": 313,
+  "license": [],
+  "source_urls": [],
+  "sub": [
+   {
+    "path": "local-dreamina-canvas-cli/references/director/jimeng-director-aesthetic/SKILL.md",
+    "name": "jimeng-director-aesthetic",
+    "description": "用即梦 3D 导演台 CLI 做白膜预演：先判断片段情绪与叙事，再按镜头不平的手法定景别、机位、透视、构图与镜头长度，用抽帧与手算核对碰撞、净空与景别，再用审美评分卡验收，交付预演片与可局部修改的镜头表。适用于叙事分镜、镜头太平、指定运镜、一镜到底、参考还原与局部镜头优化。不用于纯图片、图生视频、首尾帧、文生视频与音频生成；不含骨骼级角色绑定、字幕与后期合成。"
+   },
+   {
+    "path": "local-dreamina-canvas-cli/references/post-edit/depth-motion-capture/SKILL.md",
+    "name": "depth-motion-capture",
+    "description": "将源视频转为灰度深度视频，再用它作为动作参考，结合目标主体、背景与参考图生成新视频，尽量保留整体动作轨迹、节奏和运镜。适用于深度动捕试用与动作迁移；仅替换某个元素、其他内容保持不变时，优先视频编辑。"
+   }
+  ]
+ },
+ {
+  "dir": "local-eric-100-skill-catalog",
+  "name": "eric-100-skill-catalog",
+  "description": "Eric教程100个Skill分类目录与10套中文模板速查：视频创作、写作去AI味、增长营销、SEO、商业、设计、效率、职场、生活财务9大场景。触发语：100个Skill、Skill目录、深度比价、去AI味改写、UGC短片、每周复盘、清理收件箱、定制简历、诊断落地页、SEO体检、整理会议、摸底。只查目录不全装，常驻挑5-10条。",
+  "category": "Eric",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 3,
+  "size_mb": 0.02,
+  "text_kb": 23,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-eric-muse-account-genres",
+  "name": "eric-muse-account-genres",
+  "description": "Eric教程第1+3篇落地：31万粉美女号拆解与合规复刻（多角度人物母版锁人、图文分离先首帧后图生视频、氛围律动vs动作迁移分流、4条变现路）+205条6大Muse视频流派选型与母版（活人感POV/卡点变装热舞/不露脸感官/时尚人像/多段剧情/AI UGC带货口播）。触发语：拆美女号、人物母版锁人、图文分离、六大流派、流派选型、Eric母版、UGC带货口播母版。",
+  "category": "Eric",
+  "sub_skills": 1,
+  "files_total": 5,
+  "files_text": 5,
+  "size_mb": 0.02,
+  "text_kb": 22,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-face-lock",
+  "name": "local-face-lock",
+  "description": "AI 捏脸到锁脸的全流程：选定一张脸部参考图并锁定为身份基准，之后所有人像生成都保持同一张脸（脸型、五官、长相严格一致），发型、妆容、服装、动作、场景、画质按每条场景提示词来画。附 10 套可直接复制的场景提示词与锁脸心得。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 1,
+  "files_text": 1,
+  "size_mb": 0.02,
+  "text_kb": 15,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-female-portrait-director",
+  "name": "female-portrait-director",
+  "description": "Generate, visually expand, optimize, diagnose, and route structured AI image prompts for adult female portraits. Use for lifestyle, curve-focused, fashion, oriental, fantasy, realism, beauty, CCD, low-key cinematic, studio, sport, travel, and e-commerce portrait requests; onboarding or usage help; p",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 63,
+  "files_text": 63,
+  "size_mb": 1.34,
+  "text_kb": 1374,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-firecrawl",
+  "name": "firecrawl",
+  "description": "|",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 1,
+  "files_text": 1,
+  "size_mb": 0.03,
+  "text_kb": 26,
+  "license": [],
+  "source_urls": [
+   "https://github.com/firecrawl/cli",
+   "https://github.com/firecrawl/firecrawl-claude-plugin"
+  ],
+  "sub": []
+ },
+ {
+  "dir": "local-image-prompt-reverse",
+  "name": "local-image-prompt-reverse",
+  "description": "- 用 `muse.read` 把用户给的图片读进上下文，逐层拆解，不凭印象编造。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 2,
+  "size_mb": 0.0,
+  "text_kb": 4,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-lapian",
+  "name": "video_deconstruction",
+  "description": "拉片：以1:1复刻为目标，全维度逐镜头拆解用户上传的视频，输出复刻提示词并逐镜头生成验证一致性。全域类型覆盖：AI电商、影视短剧、动作模仿、白模视频等。用于视频拉片、镜头学习、复刻重拍；不做视频剪辑。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 22,
+  "files_text": 22,
+  "size_mb": 0.06,
+  "text_kb": 67,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-liquid-glass",
+  "name": "liquid-glass",
+  "description": "Add liquid glass UI to a React app with Liquid Glass UI (bilalgursen/liquid-glass) — copy-paste components, one verb each: glass buttons (press), async action buttons whose arrow droplet melts into the body when pressed (merge), tabs whose selection travels as a lens (travel), badges with text flowi",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 16,
+  "files_text": 15,
+  "size_mb": 0.12,
+  "text_kb": 124,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [
+   "https://github.com/bilalgursen/liquid-glass"
+  ],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-8bit-pixel-art",
+  "name": "8bit-pixel-art",
+  "description": "Create sparse abstract Instagram/editorial 8-bit pixel artwork from a natural-language brief, or distill an uploaded photo into either a soft-edged coarse-pixel subject cluster on a clean portrait paper field or an intentional edge-to-edge pixel composition when the source calls for full bleed. Use ",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 16,
+  "files_text": 5,
+  "size_mb": 15.06,
+  "text_kb": 51,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-abstract-line-poster",
+  "name": "abstract-line-poster",
+  "description": "Generate original abstract hand-drawn line posters from any theme, sentence, event, object, article idea, or supplied image. Always use this skill when the user asks for 抽象线条海报、手绘线稿海报、留白活动海报、wine/coffee/party zine poster, naive editorial line art, or asks to keep this skill's paper palette, conversa",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 1,
+  "files_text": 1,
+  "size_mb": 0.02,
+  "text_kb": 17,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-ache-life-to-comic",
+  "name": "ache-life-to-comic-skill",
+  "description": "把用户持续发送的日常、照片、知识笔记、会议纪要、读书心得和完整长文，整理为可长期续更、按月成册的漫画手帐连载。用于用户提到漫画人生、续更、连载、收进我的书、把今天或照片记下来、制作月册/季度部/年度合辑，或要求沿用既有画风与持续角色时；不用于没有长期保存意图的一次性主题漫画。",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 136,
+  "files_text": 47,
+  "size_mb": 73.57,
+  "text_kb": 189,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-baoyu-article-illustrator",
+  "name": "baoyu-article-illustrator",
+  "description": "Analyzes article structure, identifies positions requiring visual aids, generates illustrations with Type × Style × Palette three-dimension approach. Use when user asks to \"illustrate article\", \"add images\", \"generate images for article\", or \"为文章配图\".",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 37,
+  "files_text": 37,
+  "size_mb": 0.12,
+  "text_kb": 120,
+  "license": [],
+  "source_urls": [
+   "https://github.com/JimLiu/baoyu-skills"
+  ],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-baoyu-dense-infographic",
+  "name": "baoyu-infographic",
+  "description": "Generate professional infographics with 21 layout types and 22 visual styles. Analyzes content, recommends layout×style combinations, and generates publication-ready infographics. Use when user asks to create \"infographic\", \"信息图\", \"visual summary\", \"可视化\", or \"高密度信息大图\".",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 50,
+  "files_text": 50,
+  "size_mb": 0.08,
+  "text_kb": 84,
+  "license": [],
+  "source_urls": [
+   "https://github.com/JimLiu/baoyu-skills"
+  ],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-baoyu-edu-comics",
+  "name": "baoyu-comic",
+  "description": "Knowledge comic creator supporting multiple art styles and tones. Creates original educational comics with detailed panel layouts and batch-capable image generation. Use when user asks to create \"知识漫画\", \"教育漫画\", \"biography comic\", \"tutorial comic\", or \"Logicomix-style comic\".",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 39,
+  "files_text": 39,
+  "size_mb": 0.13,
+  "text_kb": 130,
+  "license": [],
+  "source_urls": [
+   "https://github.com/JimLiu/baoyu-skills"
+  ],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-baoyu-reading-slides",
+  "name": "baoyu-slide-deck",
+  "description": "Generates professional slide deck images from content. Creates outlines with style instructions, then generates individual slide images. Use when user asks to \"create slides\", \"make a presentation\", \"generate deck\", \"slide deck\", or \"PPT\".",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 35,
+  "files_text": 35,
+  "size_mb": 0.12,
+  "text_kb": 123,
+  "license": [],
+  "source_urls": [
+   "https://github.com/JimLiu/baoyu-skills"
+  ],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-baoyu-xiaohongshu-cards",
+  "name": "baoyu-xhs-images",
+  "description": "Generates infographic image card series with 12 visual styles, 8 layouts, and 3 color palettes. Breaks content into 1-10 cartoon-style image cards optimized for social media engagement. Use when user mentions \"小红书图片\", \"小红书种草\", \"小绿书\", \"微信图文\", \"微信贴图\", \"image cards\", \"图片卡片\", baoyu-xhs-images, or wants ",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 32,
+  "files_text": 32,
+  "size_mb": 0.11,
+  "text_kb": 111,
+  "license": [],
+  "source_urls": [
+   "https://github.com/JimLiu/baoyu-skills"
+  ],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-cinema-dna-21x9x3",
+  "name": "cinema-dna-21x9x3",
+  "description": "将故事或人物、场景资产转译为电影感单帧、三联或九镜分镜，并将图片与剧情组织为完整中文视频提示词，重点适配 Seedance 2.5。用于电影静帧、连续故事板、资产空间还原、专业运镜和图文提示词 HTML 交付；只要提示词时不自动生成媒体。",
+  "category": "Loomi 技能站",
+  "sub_skills": 2,
+  "files_total": 102,
+  "files_text": 70,
+  "size_mb": 6.55,
+  "text_kb": 1828,
+  "license": [],
+  "source_urls": [],
+  "sub": [
+   {
+    "path": "local-loomi-cinema-dna-21x9x3/jimeng/影视工业级宽银幕分镜/SKILL.md",
+    "name": "影视工业级宽银幕分镜",
+    "description": "将故事、人物和场景参考转为电影感单帧、三联或九镜分镜，并按需要交付完整中文视频提示词。适用于商用影视分镜、画风保真、空间还原、动作连续性和运镜设计。用户只要静帧或提示词时，不自动增加视频生成任务。"
+   }
+  ]
+ },
+ {
+  "dir": "local-loomi-cinematic-product-promo",
+  "name": "video-shotcraft",
+  "description": "Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound design. Use for full product promos, reproducing Ink Press, single shot-card effects, or finding, adding, replacing and aligning sound effects",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 261,
+  "files_text": 192,
+  "size_mb": 38.83,
+  "text_kb": 1138,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [
+   "https://github.com/Vincentwei1021/video-shotcraft",
+   "https://github.com/remotion-dev/remotion"
+  ],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-codex-ppt",
+  "name": "codex-ppt",
+  "description": "Generate visually unified image-based PPT/PPTX decks from articles, reports, papers, notes, or outlines.",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 40,
+  "files_text": 39,
+  "size_mb": 0.26,
+  "text_kb": 268,
+  "license": [],
+  "source_urls": [
+   "https://github.com/ningzimu/codex-ppt-skill"
+  ],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-culture-fragment-poster-engine",
+  "name": "culture-fragment-poster-engine",
+  "description": "Convert fragmented cultural visual materials into traceable asset indexes, visual genes, high-end brand visual systems, poster concepts, image-generation prompts, and refined poster/KV/ad/cover layout directions. Use when the user asks to organize folders of cultural images, photography, traditional",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 11,
+  "files_text": 5,
+  "size_mb": 12.01,
+  "text_kb": 40,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-da-brand-ip",
+  "name": "da-brand-ip",
+  "description": "为个人、企业、公司、品牌、学校、社群及组织创建和复用 IP 形象资产。支持真人转译、原创吉祥物、产品拟人、品牌符号角色与已有 IP 规范化；提供149种初始风格，其中25种优先采用用户实测来源，先选方向和主形象，再交付含服饰特征与5—7色色板的主形象设计卡、三视图、固定5动作6表情总览图三张白底英文资产。保存多品牌角色与版本，使用已确认IP为用户提供的文章、公司海报、产品宣传和节日文案设计图片，按原文语言与发布平台适配，未指定平台先询问；可准备X分享素材。",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 182,
+  "files_text": 174,
+  "size_mb": 3.2,
+  "text_kb": 745,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-dreamy-motion-editorial",
+  "name": "dreamy-motion-editorial",
+  "description": "Extract the semantic hero from any casual photo and rebuild it as a premium hazy dreamlike motion-editorial image with large negative space, simplified context, selective preservation, and restrained poster hierarchy. Use when the user provides or references a photo and asks for 高级感、朦胧感、梦幻感、电影感、慢门拖影",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 12,
+  "files_text": 10,
+  "size_mb": 0.06,
+  "text_kb": 65,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-editorial-dot-cover",
+  "name": "editorial-dot-cover",
+  "description": "Create deterministic editorial-style cover images with a warm paper-gray background, oversized black slab-serif/Chinese display typography, generous whitespace, and a dotted vector analysis icon. Use when the user asks for a “点阵编辑风封面”, “暖灰杂志风封面”, “Codex + Hyperframes 同款封面”, or wants to reproduce/ada",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 5,
+  "files_text": 4,
+  "size_mb": 0.93,
+  "text_kb": 17,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-fantasy-minimal-magazine",
+  "name": "fantasy-minimal-magazine",
+  "description": "Create FANTASY-branded 3:4 minimal editorial magazine posters from user-provided images by reading the image, reducing visual information, translating it into abstract editorial material, composing with large whitespace, and generating content-driven typography. Use when the user asks for \"fantasy-极",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 9,
+  "files_text": 4,
+  "size_mb": 9.59,
+  "text_kb": 34,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-garden-interactive-web-talk",
+  "name": "web-video-presentation",
+  "description": "把一篇文章或口播稿，做成\"看起来像视频\"的点击驱动 16:9 网页演示，可选合成口播音频。流程：原始文章 → **一次产出**口播稿 + outline 开发计划 → 用户**一次对齐** 5 件事（稿子 / outline / 主题 / 素材 / 开发模式）→ 网页开发（逐章 / 顺序 / 并行）→ 可选音频合成（provider-agnostic：内置 MiniMax mmx-cli + OpenAI TTS，可换 ElevenLabs / edge-tts / Azure / 自带 TTS）。**outline 只规划节奏与信息密度，不规划动画** —— 动画由章节开发时按 PRINCI",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 95,
+  "files_text": 95,
+  "size_mb": 0.34,
+  "text_kb": 348,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-generative-algorithmic-art",
+  "name": "algorithmic-art",
+  "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avo",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 4,
+  "files_text": 4,
+  "size_mb": 0.06,
+  "text_kb": 58,
+  "license": [
+   "LICENSE.txt"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-guizang-material-illustration",
+  "name": "guizang-material-illustration",
+  "description": "Generate Guizang-style material illustrations, labeled explanatory visuals, material-styled chart illustrations, and data-first editorial images from articles, notes, product concepts, workplace reports, creator posts, tutorials, school materials, humanities topics, science explanations, screenshots",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 13,
+  "files_text": 12,
+  "size_mb": 0.06,
+  "text_kb": 61,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-guizang-social-card",
+  "name": "guizang-social-card-skill",
+  "description": "Generate Guizang-style social card image sets, Live Photo motion cards, material-first Live Photo puzzle layouts, triple Live Photo collages, long-video-to-Live-Photo treatments, and WeChat official account cover pairs from articles, scripts, screenshots, product notes, subtitles, photos, or user-su",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 50,
+  "files_text": 32,
+  "size_mb": 2.34,
+  "text_kb": 495,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-guizang-web-ppt",
+  "name": "guizang-ppt-skill",
+  "description": "生成横向翻页网页 PPT（单 HTML 文件），含 WebGL 背景、演讲者视图、观众屏同步、讲稿备注、章节幕封、数据大字报、图片网格等模板。提供两种风格：① \"电子杂志 × 电子墨水\"（衬线 + 流体背景 + 暖色） ② \"瑞士国际主义\"（无衬线 + 网格点阵 + IKB/柠檬黄/柠檬绿/安全橙高亮）。当用户需要制作分享 / 演讲 / 发布会风格的网页 PPT，或提到\"杂志风 PPT\"、\"瑞士风 PPT\"、\"Swiss Style\"、\"horizontal swipe deck\"时使用。",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 32,
+  "files_text": 17,
+  "size_mb": 5.89,
+  "text_kb": 678,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [
+   "https://github.com/op7418/guizang-ppt-skill"
+  ],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-heytea-doodle-poster",
+  "name": "heytea-doodle-poster",
+  "description": "Turn an uploaded photo into a HEYTEA-inspired white-space poster with a photographic subject, 4–5 black doodle people, a short Chinese caption and a hand-drawn arrow. Use for photo-to-doodle posters; generate with available reference-image tools or deliver a complete image-editing prompt when genera",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 2,
+  "files_text": 2,
+  "size_mb": 0.02,
+  "text_kb": 16,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-ian-xiaohei-illustrations",
+  "name": "ian-xiaohei-illustrations",
+  "description": "生成 Ian 风格的中文正文配图。用于用户要求为中文文章、帖子、博客、Notion 文档、工作流文档、方法论、流程、结构、状态、隐喻或观点生成“怪诞”“小黑”“手绘”“正文配图”“文章插图”“配图建议”“shot list”“去标题/改图”等任务；默认使用小黑 IP、纯白手绘、少量红橙蓝批注、简洁清爽但天马行空的视觉风格。",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 21,
+  "files_text": 7,
+  "size_mb": 12.97,
+  "text_kb": 16,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-ink-wash-poster",
+  "name": "ink-wash-poster",
+  "description": "Generate an ink-wash editorial poster prompt and the matching bitmap image from a user's theme, sentence, object, mood, article idea, photo, content brief, poem, memory, event, place, or other creative material. Use when the user wants a quiet, spacious, tactile ink-wash poster, cover, cultural visu",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 11,
+  "files_text": 6,
+  "size_mb": 7.2,
+  "text_kb": 56,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-kimi-inspired-poster",
+  "name": "kimi-inspired-poster",
+  "description": "Create original Kimi-inspired visual assets through two confirmed branches: (1) posters, covers, launch visuals, social graphics, calendars, and image-generation prompts; or (2) infographics, PPT/slide visuals, flowcharts, framework maps, timelines, comparisons, data cards, and text-heavy article il",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 49,
+  "files_text": 30,
+  "size_mb": 15.51,
+  "text_kb": 228,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-linkpix-scene-image",
+  "name": "linkpix-scene-image",
+  "description": "根据商品自动生成真实、高质感的商品场景图，适用于家居、美妆、服饰、数码等行业。当用户要求生成商品场景图、使用场景展示图、氛围图、生活方式图（lifestyle）时必须触发。关键词：LinkPix、qhkit、场景图、商品场景、使用场景、氛围图、lifestyle、生活方式图、实景图、家居场景、美妆场景、点击率、转化率。",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 2,
+  "files_text": 2,
+  "size_mb": 0.01,
+  "text_kb": 10,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-logo-generator",
+  "name": "logo-generator",
+  "description": "Generate professional SVG logos and high-end showcase images. Use when the user wants to: (1) Create a logo or icon for their product/brand, (2) Generate logo design concepts based on product information, (3) Create professional logo showcase presentations with multiple background styles, (4) Export",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 13,
+  "files_text": 10,
+  "size_mb": 0.12,
+  "text_kb": 114,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-make-photo-stamp-archive",
+  "name": "make-photo-stamp-archive",
+  "description": "Transform one or more supplied photos into clean direct-splice archival artworks that pair a faithfully preserved photograph with a warm-white paper panel containing a compact hand-pressed custom seal or stamp. Use for requests mentioning 图章、印章、stamp、seal、照片加图章、照片档案、左右拼接、清爽纸张、圆形章、方形章、异形章、建筑轮廓章、主体缩小、",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 7,
+  "files_text": 6,
+  "size_mb": 0.02,
+  "text_kb": 20,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-marketing-growth-skills",
+  "name": "local-loomi-marketing-growth-skills",
+  "description": "技能包，内含 53 个子技能",
+  "category": "Loomi 技能站",
+  "sub_skills": 53,
+  "files_total": 689,
+  "files_text": 687,
+  "size_mb": 5.88,
+  "text_kb": 5916,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": [
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/ab-testing/SKILL.md",
+    "name": "ab-testing",
+    "description": "When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing at all: sample size, duration, significance, hypotheses, and experiment backlogs. For tracking setup, see analytics. For page-level conversi"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/ad-creative/SKILL.md",
+    "name": "ad-creative",
+    "description": "When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, LinkedIn, and TikTok, fresh angles when creative fatigues. Test hypotheses name the metric, comparison, and expected direction. No AI tells li"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/ads/SKILL.md",
+    "name": "ads",
+    "description": "When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split, why CPA rose, kill or keep a campaign. End with facts, hypotheses, and missing data; label unavailable inputs MISSING instead of estimat"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/ai-seo/SKILL.md",
+    "name": "ai-seo",
+    "description": "When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which content gets cited, or whether llms.txt or a page format is worth it: AEO, GEO, AI visibility, agent-readable sites. For technical and on-page SEO, see seo-aud"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/analytics/SKILL.md",
+    "name": "analytics",
+    "description": "When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tracking plans, GA4, GTM, Mixpanel, PostHog, UTMs. Rate metrics divide matching closed windows, never full-period spend by partial-period results. For conve"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/aso/SKILL.md",
+    "name": "aso",
+    "description": "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors."
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/attribution/SKILL.md",
+    "name": "attribution",
+    "description": "When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or how to credit podcasts and dark social: attribution models, platforms that over-claim, MMM, incrementality and holdout tests, self-reported attribution. For trackin"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/churn-prevention/SKILL.md",
+    "name": "churn-prevention",
+    "description": "When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cancellation flows, exit surveys, save offers, dunning and failed-payment recovery. For win-back emails, see emails. For in-app upgrade screens, see paywalls."
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/co-marketing/SKILL.md",
+    "name": "co-marketing",
+    "description": "When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work and leads: integration partners, cross-promotion, co-branded content, joint webinars. For referral programs, see referrals. For launch partnerships, see launch."
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/cold-email/SKILL.md",
+    "name": "cold-email",
+    "description": "When the user wants to write or run B2B cold outbound, or asks whether an opener, reason to reach out, or email works or why nobody replies: cold emails, follow-ups, sending domains, deliverability, LinkedIn, cadences. Send from secondary domains, verify lists first, turn off open tracking, stop eve"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/community-marketing/SKILL.md",
+    "name": "community-marketing",
+    "description": "When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay quiet: Discord, Slack, forums, participation, community-led growth, advocates. For referral programs, see referrals. For creator partnerships, see influencer-marke"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/competitor-profiling/SKILL.md",
+    "name": "competitor-profiling",
+    "description": "When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or whether a conclusion about them is fair: positioning, pricing, features, reviews, SEO, observed facts kept apart from inference. For comparison pages, see competitors. For battle ca"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/competitors/SKILL.md",
+    "name": "competitors",
+    "description": "When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a public page may say about a competitor: page formats, fair claims, and outdated pages. For researching competitors, see competitor-profiling. For internal battle"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/content-strategy/SKILL.md",
+    "name": "content-strategy",
+    "description": "When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic clusters, editorial calendars, roadmaps tied to customers and search. For writing pieces, see copywriting. For SEO audits, see seo-audit. For social content, s"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/conversion-tracking/SKILL.md",
+    "name": "conversion-tracking",
+    "description": "When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missing or doubled: GTM, pixels, CAPI, Enhanced Conversions, offline imports. Fire on confirmed success, not the submit click; verify a test conversion arrives"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/copy-editing/SKILL.md",
+    "name": "copy-editing",
+    "description": "When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch. Every edit removes AI tells: 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and sentences that trail into extra comma clauses. A r"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/copywriting/SKILL.md",
+    "name": "copywriting",
+    "description": "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims must be supportable; a declined claim names"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/cro/SKILL.md",
+    "name": "cro",
+    "description": "When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or remove a field or element: landing and pricing pages, lead forms, or a URL shared for feedback. For signup flows, see signup. For activation, see onboarding. For "
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/customer-research/SKILL.md",
+    "name": "customer-research",
+    "description": "When the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to conclude, and what to ask next: interviews, surveys, voice of customer, personas, JTBD, mining Reddit and reviews. For copy from research, see copywriting. For "
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/directory-submissions/SKILL.md",
+    "name": "directory-submissions",
+    "description": "When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether listings are working: Product Hunt, G2, Capterra, AlternativeTo, MCP registries, awesome lists, and a submission tracker. For the broader launch, see launch. For"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/emails/SKILL.md",
+    "name": "emails",
+    "description": "When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture, and win-back flows. No AI tells like 'it's not X, it's Y', 'no X, no Y, no Z' lists, or fake 'Re:' subject lines. For cold outreach, s"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/events/SKILL.md",
+    "name": "events",
+    "description": "When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths, meetups, show-up rates, and follow-up into pipeline. For launches, see launch. For joint webinars, see co-marketing. For community programs, see communi"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/free-tools/SKILL.md",
+    "name": "free-tools",
+    "description": "When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which one to pick: calculators, graders, generators, and other interactive tools for leads, SEO, and links. For downloadable lead magnets, see lead-magnets."
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/image/SKILL.md",
+    "name": "image",
+    "description": "When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog heroes, social graphics, product mockups, banners, OG images. For ad images, see ad-creative. For video, see video."
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/influencer-marketing/SKILL.md",
+    "name": "influencer-marketing",
+    "description": "When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit, what to pay, which rights to buy, or whether a sponsorship worked: vetting, contracts, briefs, UGC, newsletter and podcast sponsorships, FTC disclosure. For affiliate payouts, see referrals. For communit"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/launch/SKILL.md",
+    "name": "launch",
+    "description": "When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta and early access, waitlists, release go-to-market, launch checklists, release notes. For marketing after launch, see marketing-ideas. For the offer, see of"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/lead-magnets/SKILL.md",
+    "name": "lead-magnets",
+    "description": "When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): checklists, templates, ebooks, gated guides, content upgrades. For interactive tools, see free-tools. For the follow-up sequence, see emails. For popups that"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/link-building/SKILL.md",
+    "name": "link-building",
+    "description": "When the user wants backlinks and mentions that lift rankings and AI citations, or asks how to get sites to link, whether a link tactic is safe, or where to buy placements: link gaps, unlinked mentions, broken links, guest posts, link marketplaces. On paid links, state Google's rule (rel=sponsored o"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/marketing-council/SKILL.md",
+    "name": "marketing-council",
+    "description": "When the user wants several expert takes on a marketing decision, or asks what a famous marketer would say about it: a simulated board (Seth Godin, David Ogilvy, April Dunford, Byron Sharp, and more), each grounded in their documented frameworks, where they disagree, and a recommendation. To execute"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/marketing-ideas/SKILL.md",
+    "name": "marketing-ideas",
+    "description": "When the user wants marketing ideas or growth tactics for a software product, or asks what to try to get attention or the next customers with little time or budget, or after the obvious channels. Draws on a library of 139 ideas. For a specific channel, see that skill (ads, social, emails, and others"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/marketing-loops/SKILL.md",
+    "name": "marketing-loops",
+    "description": "When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly or daily automated check should do, remember, and when it should stop: SEO and ads checks, churn watches, outbound triage. For one-off ideas, see marketing-ideas. For the test loop, see ab-t"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/marketing-plan/SKILL.md",
+    "name": "marketing-plan",
+    "description": "When the user wants a full marketing or go-to-market plan for a client, an advised company, or their own product, or asks how to sequence or prioritize several initiatives with a fixed team and budget: channels, budget, team, goals across AARRR, market sizing. For positioning first, see product-mark"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/marketing-psychology/SKILL.md",
+    "name": "marketing-psychology",
+    "description": "When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a persuasion tactic is honest: biases, mental models, anchoring, social proof, scarcity, loss aversion, framing. For a page, see cro. For pricing tactics, see pricing. For copy, see"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/offers/SKILL.md",
+    "name": "offers",
+    "description": "When the user wants to design or improve the offer itself, or asks why it isn't selling or how to add urgency honestly: value stacking, bonuses, guarantees, scarcity, payment plans, upsells. Best for services, courses, coaching, and high-ticket B2B; for self-serve SaaS, read pricing first. For price"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/onboarding/SKILL.md",
+    "name": "onboarding",
+    "description": "When the user wants better onboarding and activation, or asks why new users don't stick or what the first session should do: first-run experience, aha moments, checklists, empty states, time to value. For the signup flow itself, see signup. For onboarding emails, see emails."
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/paywalls/SKILL.md",
+    "name": "paywalls",
+    "description": "When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users to pay (after they've seen value): upgrade screens, upsell modals, feature gates, limit-reached and trial-expired screens, mobile subscription paywalls. For public pricing pages, "
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/popups/SKILL.md",
+    "name": "popups",
+    "description": "When the user wants to create or improve popups, modals, slide-ins, sticky bars, and banners, or asks whether one will help or annoy and when to show it: exit intent, email capture, scroll and time triggers, announcements. For forms and pages outside popups, see cro."
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/pricing/SKILL.md",
+    "name": "pricing",
+    "description": "When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value metrics, per-seat vs usage, freemium and trials, willingness to pay, pricing pages. For in-app upgrade screens, see paywalls. For offers on services, cou"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/product-marketing/SKILL.md",
+    "name": "product-marketing",
+    "description": "When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what belongs in it or whether positioning or ICP is clear enough: product, ICP, positioning, competitors, customer language, brand voice. Use it before other marketing skills on a new pr"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/programmatic-seo/SKILL.md",
+    "name": "programmatic-seo",
+    "description": "When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, comparison, directory, and '[X] for [Y]' pages, each useful rather than thin. For SEO audits, see seo-audit. For content planning, see content-strategy."
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/prospecting/SKILL.md",
+    "name": "prospecting",
+    "description": "When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioritize, or where to spot buyers with the problem: buying signals, enrichment, verification, account research. Verify emails before a sequence, never scrape LinkedIn: define audiences in S"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/public-relations/SKILL.md",
+    "name": "public-relations",
+    "description": "When the user wants press and media coverage, or asks what to say to a reporter, whether a story is newsworthy, or how to handle a crisis: pitches, press releases, media lists, HARO, op-eds, podcast guest prep, newsjacking (public relations, not pull requests). For directories, see directory-submiss"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/referrals/SKILL.md",
+    "name": "referrals",
+    "description": "When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or which loop to start with: refer-a-friend incentives, commissions and payouts, partner programs, 'made with' badges, review campaigns. For launch virality, see launch. For creator deals, "
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/reverse-engineer-marketing/SKILL.md",
+    "name": "reverse-engineer-marketing",
+    "description": "When the user wants to know how another company grew and what to copy, or asks what a competitor did and when: a dated log of their moves against their traffic from public data, archives, job posts, reviews, and their funnel, compared with the user's data, ending in plays routed to other skills. Als"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/revops/SKILL.md",
+    "name": "revops",
+    "description": "When the user wants to design revenue operations, or asks when a lead is ready for sales or why sales and marketing disagree on lead quality: lifecycle stages, MQL and SQL, scoring, routing, handoff, pipeline stages, CRM automation. For outbound copy, see cold-email. For email flows, see emails."
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/sales-enablement/SKILL.md",
+    "name": "sales-enablement",
+    "description": "When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the case: decks, one-pagers, objection handling, demo scripts, talk tracks, battle cards, proposals, win-loss. For public comparison pages, see competitors. For buyer research, see cus"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/schema/SKILL.md",
+    "name": "schema",
+    "description": "When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, recipe, FAQ, rich result eligibility (FAQ no longer earns Google rich results), Search Console errors. For broader SEO, see seo-audit. For AI searc"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/seo-audit/SKILL.md",
+    "name": "seo-audit",
+    "description": "When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redirects is right: technical SEO, indexing, Google updates, on-page and titles, Core Web Vitals, local SEO. Start here when someone just says their SEO is b"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/signup/SKILL.md",
+    "name": "signup",
+    "description": "When the user wants better signup, registration, and trial start flows, or asks which fields or steps to cut or whether to require a card: SSO and drop-off before an account exists. For what happens after signup, see onboarding. For lead forms that don't create an account, see cro."
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/site-architecture/SKILL.md",
+    "name": "site-architecture",
+    "description": "When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure, internal linking, website builders and migrations. Not XML sitemaps (see seo-audit). For structured data, see schema."
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/sms/SKILL.md",
+    "name": "sms",
+    "description": "When the user wants SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned cart, win-back, and promo texts, WhatsApp templates and windows, TCPA and A2P 10DLC compliance, SMS vs email. For email, see emails. For phone capture popups, see popups."
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/social/SKILL.md",
+    "name": "social",
+    "description": "When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, calendars, build-in-public posts from commits, listening. No AI tells like 'it's not X,"
+   },
+   {
+    "path": "local-loomi-marketing-growth-skills/skills/video/SKILL.md",
+    "name": "video",
+    "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For vide"
+   }
+  ]
+ },
+ {
+  "dir": "local-loomi-migrate-design-system",
+  "name": "migrate-design-system",
+  "description": "Use when an app has to move onto a design system that already exists, such as \"migrate the app to our design system\", \"move every screen onto the new components\", a rollout, or an adoption audit. Not for making the system or for swapping raw values for tokens, which are build-design-system.",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 9,
+  "files_text": 5,
+  "size_mb": 0.09,
+  "text_kb": 26,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-minimal-zine-poster",
+  "name": "gc-minimal-zine-poster-v0-3",
+  "description": "Generate or analyze poetic paper-texture minimal zine posters with large negative space, a small editorial collage or focal element, experimental typography, and one clear color accent. Use when the user gives a theme, sentence, article, mood, object, photo, content brief, reference images, or an im",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 15,
+  "files_text": 8,
+  "size_mb": 1.15,
+  "text_kb": 38,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-modern-canvas-design",
+  "name": "canvas-design",
+  "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 83,
+  "files_text": 29,
+  "size_mb": 5.3,
+  "text_kb": 139,
+  "license": [
+   "LICENSE.txt"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-mono-color",
+  "name": "mono-color",
+  "description": "Generate original one-ink or controlled two-ink editorial images from any theme, sentence, article idea, object, or reference photo. Always use this skill when the user asks for 单色海报、双色印刷、单色调视觉、蓝色/绿色孔版印刷、risograph、网点照片、复古或当代编辑排版、zine poster, monochrome editorial poster, duotone print, or asks to use",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 68,
+  "files_text": 37,
+  "size_mb": 61.95,
+  "text_kb": 151,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-muted-zine-poster",
+  "name": "gc-muted-zine-poster-v0-1",
+  "description": "Generate Muted Zine Poster v0.1 poetic paper-poster prompts and the matching generated image. Use when the user gives a theme, sentence, object, mood, article idea, photo, or content brief and wants a quiet Japanese/Korean zine-like editorial poster with large negative space, aged paper texture, exp",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 2,
+  "size_mb": 0.02,
+  "text_kb": 15,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-muyang-illustration",
+  "name": "local-loomi-muyang-illustration",
+  "description": "技能包，内含 9 个子技能",
+  "category": "Loomi 技能站",
+  "sub_skills": 9,
+  "files_total": 51,
+  "files_text": 26,
+  "size_mb": 34.11,
+  "text_kb": 39,
+  "license": [],
+  "source_urls": [],
+  "sub": [
+   {
+    "path": "local-loomi-muyang-illustration/muyang-cinematic-narrative/SKILL.md",
+    "name": "muyang-cinematic-narrative",
+    "description": "风格包含：清冷夏日插画、童话巨宠插画。用于收集用户指定的主体和具体风格，将主体原样填入对应固定配方并直接生成图片；不得展示提示词、扩写动作、场景或叙事。"
+   },
+   {
+    "path": "local-loomi-muyang-illustration/muyang-dark-fashion/SKILL.md",
+    "name": "muyang-dark-fashion",
+    "description": "风格包含：暗调黑红插画、暗黑韩系插画、暗黑冷光插画。用于收集用户指定的主体和具体风格，将主体原样填入对应固定配方并直接生成图片；不得展示提示词、扩写、改写或混合光色。"
+   },
+   {
+    "path": "local-loomi-muyang-illustration/muyang-editorial-minimal/SKILL.md",
+    "name": "muyang-editorial-minimal",
+    "description": "风格包含：精致极简插画、极简现代插画、极简冰蓝插画。用于收集用户指定的主体和具体风格，将主体原样填入对应固定配方并直接生成图片；不得展示提示词、扩写、改写或混合风格。"
+   },
+   {
+    "path": "local-loomi-muyang-illustration/muyang-fashion-colorblock/SKILL.md",
+    "name": "muyang-fashion-colorblock",
+    "description": "风格包含：蓝白时尚插画、韩系蓝白插画、黄黑撞色插画、粉蓝撞色插画。用于收集用户指定的主体和具体风格，将主体原样填入对应固定配方并直接生成图片；不得展示提示词、扩写、改写或混合风格。"
+   },
+   {
+    "path": "local-loomi-muyang-illustration/muyang-illustration/SKILL.md",
+    "name": "muyang-illustration",
+    "description": "风格分类包含：极简编辑、撞色时装、柔焦梦幻、纯白高定、暗黑时尚、东方诗意、复古版画、电影叙事，共 25 种固定风格。作为沐阳插画总入口，用于收集主体和具体风格、路由到对应固定配方并直接生成图片；不向用户展示内部提示词。"
+   },
+   {
+    "path": "local-loomi-muyang-illustration/muyang-oriental-poetry/SKILL.md",
+    "name": "muyang-oriental-poetry",
+    "description": "风格包含：庭院手绘插画、东方青绿插画、极简墨灰插画。用于收集用户指定的主体和具体风格，将主体原样填入对应固定配方并直接生成图片；不得展示提示词、扩写或增加东方意象。"
+   },
+   {
+    "path": "local-loomi-muyang-illustration/muyang-print-poster/SKILL.md",
+    "name": "muyang-print-poster",
+    "description": "风格包含：复古剪影插画、复古电影插画、日式版画插画。用于收集用户指定的主体和具体风格，将主体原样填入对应固定配方并直接生成图片；不得展示提示词、扩写或改变色数。"
+   },
+   {
+    "path": "local-loomi-muyang-illustration/muyang-soft-dream/SKILL.md",
+    "name": "muyang-soft-dream",
+    "description": "风格包含：复古柔焦插画、柔焦烟灰插画、梦幻鎏金插画、梦幻彩虹插画、柔焦霓虹插画。用于收集用户指定的主体和具体风格，将主体原样填入对应固定配方并直接生成图片；不得向用户展示提示词。"
+   },
+   {
+    "path": "local-loomi-muyang-illustration/muyang-white-couture/SKILL.md",
+    "name": "muyang-white-couture",
+    "description": "风格包含：柔纱纯白插画、华丽银灰插画。用于收集用户指定的主体和具体风格，将主体原样填入对应固定配方并直接生成图片；不得展示提示词、扩写或改写。"
+   }
+  ]
+ },
+ {
+  "dir": "local-loomi-novel-outline",
+  "name": "novel-outline",
+  "description": "|",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 12,
+  "files_text": 9,
+  "size_mb": 0.2,
+  "text_kb": 53,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-oh-story",
+  "name": "story",
+  "description": "网络小说工具箱主入口。根据用户需求自动路由到对应 skill，并可启动本地 Dashboard。触发方式：/story、$story、/story dashboard、/网文、「我想写小说」「记住我的写作习惯」「打开工作台」「检查更新」。",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 7,
+  "files_text": 5,
+  "size_mb": 0.13,
+  "text_kb": 100,
+  "license": [],
+  "source_urls": [
+   "https://github.com/zenstory-ai/oh-story-claudecode"
+  ],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-photo-abstract-editorial",
+  "name": "photo-abstract-editorial",
+  "description": "Create a clean, vertical editorial artwork that preserves an uploaded photograph as the original image and pairs it with a restrained, photo-derived abstract memory panel and poetic English title. Use when asked to transform a photo into an abstract editorial diptych, photo-plus-abstraction composit",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 16,
+  "files_text": 6,
+  "size_mb": 8.32,
+  "text_kb": 37,
+  "license": [
+   "LICENSE.md"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-photo-to-zine-postcard",
+  "name": "photo-to-zine-postcard",
+  "description": "Turn a user-provided photograph into a minimal two-sided 2:3 zine-style postcard. Preserve the original photo above, then create a sparse hand-drawn source-specific motif, minimal metadata, three sampled color swatches, and a matching functional postcard back.",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 18,
+  "files_text": 8,
+  "size_mb": 21.37,
+  "text_kb": 28,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-professional-architecture-diagram",
+  "name": "baoyu-diagram",
+  "description": "Create professional diagrams with configurable dark/light theme via CSS custom properties. Use this skill whenever the user asks for any kind of technical or conceptual diagram, visualization of a system, process flow, data flow, component relationship, network topology, decision tree, org chart, st",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 14,
+  "files_text": 13,
+  "size_mb": 0.06,
+  "text_kb": 52,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-reality-restaged",
+  "name": "reality-restaged",
+  "description": "Reinterpret documentary, travel, street, cultural, and human-centered photographs through the distinctive Reality Restaged visual language: radically simplified theatrical environments, large saturated color fields, strong negative space, cinematic recomposition, one impossible relationship, monumen",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 17,
+  "files_text": 2,
+  "size_mb": 31.4,
+  "text_kb": 39,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-regional-culture-poster",
+  "name": "regional-culture-poster",
+  "description": "Convert Chinese provinces, municipalities, autonomous regions, cities, counties, ancient cities, and cultural regions into restrained contemporary posters led by one culturally transformed Chinese character. Supports direct one-shot final image generation and layered production. Use when the user as",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 36,
+  "files_text": 12,
+  "size_mb": 1.01,
+  "text_kb": 87,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-rn-motion-director",
+  "name": "rn-motion-director",
+  "description": "Motion-first AI video director for topic-to-video creation. Use when the user gives a theme, idea, article, script, or brief and wants AI to freely create a real animated video instead of a PPT/slideshow-style explainer; when deciding visual metaphors, motion grammar, scene beats, component choices,",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 4,
+  "files_text": 4,
+  "size_mb": 0.01,
+  "text_kb": 11,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-scene-to-art-lab",
+  "name": "scene-to-art-lab",
+  "description": "Transform a user-supplied photograph into an original vertical 3:4 art-directed poster using watercolor, pop-art screenprint, expressive painting, ink-wash, relief print, editorial surrealism, or a controlled hybrid. Use when the user asks to reinterpret a real scene, portrait, object, vehicle, land",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 7,
+  "files_text": 7,
+  "size_mb": 0.04,
+  "text_kb": 46,
+  "license": [
+   "LICENSE.txt"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-scenes-gathered-zine",
+  "name": "scenes-gathered-zine-v1-3",
+  "description": "Transform a user-supplied photo into a vertical 3:5 Gathered Scenes Zine poster that anchors truthful photography inside a spacious source-derived abstract illustration field, aggressively compresses dense foliage and other micro-detail into a few large quiet forms, integrates one high-chroma hue as",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 2,
+  "files_text": 2,
+  "size_mb": 0.04,
+  "text_kb": 38,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-seedance-director",
+  "name": "seedance-director",
+  "description": "将任意一句想法（故事、人物、图片、场景、历史事件、电影桥段、广告、旅行、科幻、动作、情感、纪录片）重构为可直接投喂 Seedance 2.5 的 30 秒电影级视频提示词，包含五幕结构、七维分镜、一致性锁定、物理与微表情校正、声音设计。当用户要求写视频提示词、分镜脚本、AI 短剧脚本、Seedance/即梦视频 prompt、电影感镜头设计，或提到「分镜」「运镜」「视频脚本」「AI 短片」「30 秒视频」时使用。Generates 30-second cinematic video prompts and shot lists for Seedance 2.5 and other AI vid",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 10,
+  "files_text": 10,
+  "size_mb": 0.05,
+  "text_kb": 53,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-short-drama-director",
+  "name": "short-drama-director",
+  "description": "【漫剧老李AIGC 全流程Skill · V8.2.0-SLIM 精简套装版】抖音/红果爆款短剧与漫剧的工业化编剧＋视听导演系统（1 总控 + 10 子技能 · 四层纵深）。走通 剧本开发 → 分镜 → 资产提示词 → 打戏 → 投喂稿 → 出稿质检 全链路，产出可直接投喂 Seedance 2.5 / 2.0 的视频提示词组（模型版本强制锁定）。⚠️ 动手前五道前置锁（① 素材来源 ② 模型版本 ③ 画幅 ④ 交付形态 ⑤ 段缝衔接）＋ 画风锁：任何一道未指定时，必须停下询问用户并把选项摆出来让他勾，禁止默认跳过、禁止替用户推断——这是硬门，不是建议；另含动作强度三档定档。触发场景：写短剧剧",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 76,
+  "files_text": 75,
+  "size_mb": 1.94,
+  "text_kb": 1982,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-space-multi-design-ppt",
+  "name": "space-multi-design-ppt",
+  "description": "品牌设计风格驱动的幻灯片生成器。将用户内容智能匹配到 62 个顶级品牌设计系统（Apple、Notion、Claude、Stripe、Linear、Tesla 等），拉取真实品牌设计规范（DESIGN.md）后生成像素级还原品牌风格的 HTML 幻灯片，或用 python-pptx 原生构建可编辑 PPTX（制作前会询问用户要哪种输出）。用户要求\"做 PPT\"、\"做个 slide\"、\"生成演示文稿\"、\"design slide\"、\"用 XX 风格做幻灯片\"、\"把这篇文章做成 deck\"、\"输出 pptx\"、提到 presentation/keynote/路演/汇报材料，或发来一段内容希望变成幻",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 8,
+  "files_text": 8,
+  "size_mb": 0.04,
+  "text_kb": 43,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-space-video-script",
+  "name": "space-video-script",
+  "description": "视频口播脚本撰写，两大特色——(1) 去 AI 味，把书面/AI 腔改成能念出口的真人口语；(2) 把模糊想法逼成一份精确到秒的分镜脚本（每个镜头讲什么、怎么呈现、停多久、怎么切）。当用户说「写口播脚本」「这段太 AI 了改成人话」「口播稿」「分镜脚本」「精确到秒」「script」「改成能念的」时触发。输入可以是选题正文、一段草稿，或一句模糊描述。",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 1,
+  "files_text": 1,
+  "size_mb": 0.0,
+  "text_kb": 4,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-street-photo-illustration",
+  "name": "street-photo-illustration",
+  "description": "Transform people in uploaded street, travel, lifestyle, casual, or commercial-space photos into clean BLACK INK or colorful editorial-chibi illustrations while preserving the original photographic environment, pose, clothing, accessories, and scene relationships. Use when the user asks to illustrate",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 16,
+  "files_text": 6,
+  "size_mb": 26.82,
+  "text_kb": 32,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-surreal-pop-collage",
+  "name": "surreal-pop-collage",
+  "description": "把照片变成超现实波普拼贴画(surreal pop collage)——照片去色保留为\"现实锚\"，背景替换为巨大平涂色形，全图只有一个\"不可能的巨物\"。当用户想要超现实拼贴、现实超现实化、小红书/抖音超现实海报、黑白照片+平涂色块的梦境感图片，或要把风景/人物/城市照做成超现实艺术时使用。",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 5,
+  "files_text": 4,
+  "size_mb": 0.01,
+  "text_kb": 9,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-taxue-creative-style",
+  "name": "taxue-creative-style",
+  "description": "踏雪影像风格引擎。四种能力：①按开放风格库出图（笔意水墨、留白海报、城市建筑、治愈插画、东方古典、氛围实验、写实摄影、概念海报、照片转艺术，以及独立语法：剪纸纸艺、皮影偶戏、釉面器物、纸本档案、美术片媒介；金融隐喻走 F8-V8 或纪念碑参考模板）②优化任意已有提示词（七维诊断打分+修复+注入踏雪DNA）③元提示词创作（任意需求从零构建精确提示词，按主题路由到独立语法，不锁死在 9 个家族）④学习用户偏好。子技能路由：个人 IP 插画、民国漫画杂志、面向领导生图、图片反推、节气档案全书、正宗艺术门类（见正文 §0）。触发：踏雪风格、taxue style、签名风格、文人水墨、上美影、剪纸、染色",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 117,
+  "files_text": 58,
+  "size_mb": 17.01,
+  "text_kb": 465,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-taxue-halftone",
+  "name": "taxue-halftone",
+  "description": "半调海报：用限墨+网点把任意主题做成有结构、有质感、可复用的艺术封面。支持多种印刷语言（半调/孔版/双色/木刻/蓝晒/蓝染/复印机、1-bit 剪影、撕纸拼贴），按风格给出一致又有特色的封面。六项不变式出图前先定：纸色、墨色角色、叠印方式、印刷机制、主体走向、字图音量。触发词：半调海报、艺术封面、网点、孔版、双色、Riso、duotone、木刻、蓝晒、蓝染、蓝染海报、物影、蓝晒物影、反俗套蓝染、复印机美学、不完美印刷拼贴、撕纸拼贴、编辑型印刷拼贴、有意不完美、点阵解构、丝网海报、剪纸、窗花、中式剪纸、网点剪纸、经典致敬、风格模仿、致敬、名画、艺术流派、年代美学、视觉风格转译、波普、波点、圆点场",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 87,
+  "files_text": 63,
+  "size_mb": 32.15,
+  "text_kb": 251,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-travel-memory-sticker-card",
+  "name": "travel-memory-sticker-card",
+  "description": "Transform a user-uploaded photograph into one horizontal collectible memory card with a large quiet editorial illustration, six integrated journaling-sticker motifs, three small English keywords beneath the left illustration, tactile paper grain, and deliberately clumsy flat color fields. Use when C",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 5,
+  "files_text": 4,
+  "size_mb": 0.01,
+  "text_kb": 12,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-vane-xhs-design",
+  "name": "vane-xhs-design",
+  "description": "根据用户文字、图片或主题制作小红书图文封面和正文配图，并按用户选择调用已收录的视觉风格；目前包含手帐拼贴风、极简产品风和撞色大字风。适用于规划、生成和修改小红书图文，不负责发布。",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 19,
+  "files_text": 13,
+  "size_mb": 10.56,
+  "text_kb": 35,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-vox-director",
+  "name": "vox-director",
+  "description": "Turn ONE topic into a finished Vox-style paper-collage explainer / ad video, end to end on the Atlas Cloud API + local ffmpeg — script, collage keyframes, motion, voice-over, music, captions, all automated. Use this whenever the user wants a \"Vox style\" video, a paper/torn-paper collage animation, a",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 43,
+  "files_text": 40,
+  "size_mb": 0.41,
+  "text_kb": 309,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-wikipedia-deai-humanizer",
+  "name": "humanizer",
+  "description": "|",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 6,
+  "files_text": 5,
+  "size_mb": 0.06,
+  "text_kb": 56,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-xxd-panel-028",
+  "name": "xxd-panel-028",
+  "description": "XXD Panel 028｜Isometric Micro-Landscape: places the subject of a photo into a refined minimal isometric miniature on paper, like a small model or architectural diorama cut out and set on a little paper base: simplified blocks, clean edges and a few tiny details that keep it recognisable, surrounded ",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 40,
+  "files_text": 25,
+  "size_mb": 17.87,
+  "text_kb": 230,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-loomi-yingzao",
+  "name": "yingzao",
+  "description": "Transform real Chinese architecture and place-based cultural photos into art-directed editorial posters, integrated multi-photo scenes, and optional source comparisons. Use for historic buildings, vernacular streets, culturally rooted shops, interiors, food, travel covers, and place montages; do not",
+  "category": "Loomi 技能站",
+  "sub_skills": 1,
+  "files_total": 119,
+  "files_text": 32,
+  "size_mb": 17.36,
+  "text_kb": 474,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-memory-curator",
+  "name": "local-memory-curator",
+  "description": "整理 AI 助手的长期记忆：把杂乱记忆统一成「时间戳 + 信息」格式，按判断机制打标，归入大类文件，并维护总入口文件的详细路由表与流水账。当用户说「整理记忆」「记忆太乱了」「把记忆归类一下」「新增一个记忆大类」「清理一下过时记忆」，或抱怨找不到某条记忆、记忆重复或过时时，必须使用本 skill。本 skill 自带完整的文件夹架构、默认大类（允许自定义）、书写格式、判断机制与标签体系，不预设使用者已有的记忆环境，可从零建立。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 2,
+  "size_mb": 0.03,
+  "text_kb": 26,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-muse-animated-short-film",
+  "name": "animated_short_film",
+  "description": "Skill dựng phim hoạt hình ngắn từ đầu đến cuối trên Muse AI: thu thập yêu cầu (thời lượng, ngôn ngữ, tỷ lệ khung hình), vẽ character sheets, chốt kịch bản story bible, keyframes, mega prompt từng cảnh, generate video, làm VO, dựng phim bằng ffmpeg. Tác giả: Đặng Hữu Sơn. Dùng khi user muốn làm phim ",
+  "category": "Muse 视频",
+  "sub_skills": 1,
+  "files_total": 33,
+  "files_text": 21,
+  "size_mb": 2.51,
+  "text_kb": 90,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-muse-daily-video-prompts",
+  "name": "muse-daily-video-prompts",
+  "description": "每天为 Muse 视频生成写一条不重复的中文提示词（跳舞、日常Vlog等），沿用“中文提示词（10.00秒）+人物/道具/场景/光线/机位/分镜/风格/音频/参数/负面提示词”结构，并记录历史防止重复。用户要 Muse 视频提示词、每日视频创意、出今日视频，或日常 routine 触发时使用。",
+  "category": "Muse 视频",
+  "sub_skills": 1,
+  "files_total": 10,
+  "files_text": 9,
+  "size_mb": 0.04,
+  "text_kb": 32,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-muse-video-prompt-skill",
+  "name": "muse-video-prompt-skill",
+  "description": "Prompt engineering workflow skill for Muse built-in video generation (Muse Video): six-part prompt templates → generation → multi-segment stitching → frame verification. Muse 内置视频提示词实战：写提示词 → 生成 → 拼长片 → 抽帧验证的完整闭环。",
+  "category": "Muse 视频",
+  "sub_skills": 1,
+  "files_total": 15,
+  "files_text": 14,
+  "size_mb": 0.03,
+  "text_kb": 33,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-muse-video-replica",
+  "name": "muse-video-replica",
+  "description": "把一条参考短视频拆成可直接进 Meta Muse Video 复刻的提示词包，并在成片跑偏时做定向返工。当用户给出参考视频、说「用 Muse 复刻 / 做同款 / 拆成 Muse 提示词 / 复刻出来不像 / muse-video-replica」时使用。触发语：muse-video-replica、Jasper复刻版、定向返工。",
+  "category": "Muse 视频",
+  "sub_skills": 1,
+  "files_total": 7,
+  "files_text": 6,
+  "size_mb": 0.03,
+  "text_kb": 30,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-muse-video-replication",
+  "name": "local-muse-video-replication",
+  "description": "Muse 视频 1比1复刻",
+  "category": "Muse 视频",
+  "sub_skills": 1,
+  "files_total": 13,
+  "files_text": 12,
+  "size_mb": 0.05,
+  "text_kb": 54,
+  "license": [],
+  "source_urls": [
+   "https://github.com/yt-dlp/yt-dlp"
+  ],
+  "sub": []
+ },
+ {
+  "dir": "local-muse-video-skill",
+  "name": "muse-video",
+  "description": "When the user asks to 策划/构思/设计/写脚本/画分镜 for a video project — e.g. '帮我策划一个广告创意' '这个产品演示视频怎么拍' '帮我写科幻短片的分镜脚本' '给我这个品牌TVC的美术方向'。Not for actual video rendering/compositing or AI image/video generation.",
+  "category": "Muse 视频",
+  "sub_skills": 1,
+  "files_total": 281,
+  "files_text": 114,
+  "size_mb": 37.65,
+  "text_kb": 2485,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-muse-wechat-bot",
+  "name": "local-muse-wechat-bot",
+  "description": "Muse WeChat Bot",
+  "category": "Muse 视频",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 2,
+  "size_mb": 0.01,
+  "text_kb": 5,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-nana-screenplay-writing",
+  "name": "nana-screenplay-writing",
+  "description": "|",
+  "category": "Nana 剧作",
+  "sub_skills": 1,
+  "files_total": 1,
+  "files_text": 1,
+  "size_mb": 0.02,
+  "text_kb": 15,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-nana-story-outline",
+  "name": "nana-story-outline",
+  "description": "|",
+  "category": "Nana 剧作",
+  "sub_skills": 1,
+  "files_total": 1,
+  "files_text": 1,
+  "size_mb": 0.01,
+  "text_kb": 13,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-prompt-generator",
+  "name": "local-prompt-generator",
+  "description": "把用户的一句自由描述变成 6 个差异化高质量人像摄影提示词。方法是基因拆解 + 锁定-随机双轨：用户明确指定的参数（脸型、肤色、发型、核心穿搭单品、场景、风格）在 6 个输出里全部锁死保持一致；没指定的参数从随机池抽取，6 个输出在视角、动作、光线、穿搭、表情、后期风格六个维度上强制不重复，一次拿到 6 种拍法。完整设计文档（含 23 案例基因提取、统计、mermaid 工作流）见 `references/system-design-doc.md`。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 3,
+  "size_mb": 0.03,
+  "text_kb": 30,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-real-life-emoji-sticker-sheet",
+  "name": "universal-real-life-emoji-sticker-sheet",
+  "description": "根据用户上传的参考人物图片，创建具有稳定人物身份、统一视觉风格、 明确情绪动作和准确文字的真人社交表情包贴纸合集。 支持3×3、4×4、5×5等宫格布局，以及上班、外卖、可爱、搞怪、 恋爱、日常、节日、社恐、打工人等主题。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 3,
+  "size_mb": 0.04,
+  "text_kb": 41,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-scrapling-guide",
+  "name": "scrapling-guide",
+  "description": "Scrapling抓取框架使用边界与待装说明（D4Vinci/Scrapling）：动态页抓取转Markdown、会话型MCP工具、反检测。触发语：Scrapling、扒动态页、抓取转Markdown。当前仅文档、未装依赖，装前须用户确认386MB依赖与浏览器下载。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 1,
+  "files_text": 1,
+  "size_mb": 0.0,
+  "text_kb": 2,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-stickman-video-director",
+  "name": "directing-stickman-videos",
+  "description": "Turn topics, requirements, articles or scripts into stickman videos. Director mode creates approved storyboards and standalone video prompts; Autopilot mode produces narrated, captioned illustration-and-micro-animation videos through configured generation tools and a local renderer. Also guide insta",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 100,
+  "files_text": 51,
+  "size_mb": 19.2,
+  "text_kb": 433,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-sweety-cover-lettering",
+  "name": "sweety-cover-lettering",
+  "description": "花字写真社——把一组人像做成花字作品封面。给一张或一组照片，按动作、衣服和环境选主图，配中文主标题（花字）与贴在人物/副照旁的小段文字（题签），默认 3:4 竖版，可作写真集扉页、穿搭首图、旅行相册开篇。触发语：花字写真社、做封面、花字封面、人像封面、写真封面、sweety-cover-lettering。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 2,
+  "files_text": 2,
+  "size_mb": 0.01,
+  "text_kb": 12,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-ui-micro-interactions",
+  "name": "local-ui-micro-interactions",
+  "description": "把一句交互想法扩展成可直接投喂 AI、也可直接交付开发的完整动效规格。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 4,
+  "files_text": 4,
+  "size_mb": 0.02,
+  "text_kb": 23,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-universal-design-master",
+  "name": "local-universal-design-master",
+  "description": "全域视觉设计与 AI 生图大师（原稿 `universal-design-master` v2.0.0，完整原文见 `references/original.md`）。用户只说一句“我想做什么”，就负责理解需求、确定视觉方向、匹配模板、生成专业 Prompt，并默认直接进入图像生成。覆盖艺术字、Logo、品牌、情侣、姓氏、战队、封面、海报、头像、包装、场景、产品、人物、插画等全域设计，不局限于字体。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 3,
+  "size_mb": 0.02,
+  "text_kb": 17,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-unrestricted-image-studio",
+  "name": "local-unrestricted-image-studio",
+  "description": "无限制写实生图工作室 · 复刻技能（unrestricted-image-studio）",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 3,
+  "size_mb": 0.03,
+  "text_kb": 29,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-vane-book-cinema",
+  "name": "vane-book-cinema",
+  "description": "将指定书籍的主题、情节、人物或意象转化为电影感海报；适用于为小说、纪实作品或非虚构书籍制作单张或系列海报、视觉方案和生图提示词。以书籍内容为依据，与为原创影片或其他非书籍主题设计海报的任务区分。",
+  "category": "Vane",
+  "sub_skills": 1,
+  "files_total": 7,
+  "files_text": 3,
+  "size_mb": 4.4,
+  "text_kb": 4,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-vane-cinematic-poster",
+  "name": "vane-cinematic-poster",
+  "description": "设计电影、短片和虚构影片海报，提供 36 种可选择的构图与文字排版，可依据影片内容、素材和参考图推荐版式、编写生图提示词或生成海报。适用于电影海报、影片主视觉、电影节海报及其改版；不用于普通社媒封面或与电影无关的宣传图。",
+  "category": "Vane",
+  "sub_skills": 1,
+  "files_total": 12,
+  "files_text": 4,
+  "size_mb": 18.48,
+  "text_kb": 12,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-vane-pet-new-year-portrait",
+  "name": "vane-pet-new-year-portrait",
+  "description": "当用户想用宠物照片制作春节、新年或生肖主题写真时，依据正面照及可选多角度参考图逐张生成一套独立写真；支持九宫格预览和按已选预览逐张生成。",
+  "category": "Vane",
+  "sub_skills": 1,
+  "files_total": 8,
+  "files_text": 4,
+  "size_mb": 8.66,
+  "text_kb": 11,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-vane-portrait-gif-stickers",
+  "name": "vane-portrait-gif-stickers",
+  "description": "Turn an authorized photo or existing character into a consistent character and genuinely animated GIF sticker packs in selectable styles, from Q版、真人实拍、像素到水墨. Use for 照片或现有角色制作动态表情包、个人专属表情包、韦恩表情包 and sticker-pack previews.",
+  "category": "Vane",
+  "sub_skills": 1,
+  "files_total": 10,
+  "files_text": 9,
+  "size_mb": 0.05,
+  "text_kb": 46,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-vane-wechat-red-packet-cover",
+  "name": "wechat-red-packet-cover",
+  "description": "制作微信静态红包封面：根据文字或参考图逐张生成封面，确认原图后制作红包模拟预览，再导出上传图片。适用于微信红包封面设计、修改与效果预览。",
+  "category": "Vane",
+  "sub_skills": 1,
+  "files_total": 10,
+  "files_text": 5,
+  "size_mb": 9.48,
+  "text_kb": 14,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-video-use",
+  "name": "video-use",
+  "description": "Edit any video by conversation. Transcribe, cut, color grade, generate overlay animations, burn subtitles — for talking heads, montages, tutorials, travel, interviews. No presets, no menus. Ask questions, confirm the plan, execute, iterate, persist. Production-correctness rules are hard; everything ",
+  "category": "其他本地安装",
+  "sub_skills": 2,
+  "files_total": 66,
+  "files_text": 37,
+  "size_mb": 234.02,
+  "text_kb": 578,
+  "license": [
+   "LICENSE"
+  ],
+  "source_urls": [],
+  "sub": [
+   {
+    "path": "local-video-use/skills/manim-video/SKILL.md",
+    "name": "manim-video",
+    "description": "Production pipeline for mathematical and technical animations using Manim Community Edition. Creates 3Blue1Brown-style explainer videos, algorithm visualizations, equation derivations, architecture diagrams, and data stories. Use when users request: animated explanations, math animations, concept vi"
+   }
+  ]
+ },
+ {
+  "dir": "local-voice-clone-tts",
+  "name": "voice-clone-tts",
+  "description": "Clone a voice from a short reference clip and speak any text with it, using VoxCPM2 through the free public OpenBMB demo. Use when the user wants a voice note / spoken audio in a specific person's voice, or wants to swap in a new reference clip to clone a different voice.",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 10,
+  "files_text": 7,
+  "size_mb": 2.1,
+  "text_kb": 20,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "local-voicestudio-voice-clone",
+  "name": "local-voicestudio-voice-clone",
+  "description": "VoiceStudio 安装与声音克隆",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 1,
+  "files_text": 1,
+  "size_mb": 0.01,
+  "text_kb": 6,
+  "license": [],
+  "source_urls": [
+   "https://github.com/debpalash/VoiceStudio",
+   "https://github.com/debpalash/VoiceStudio.git"
+  ],
+  "sub": []
+ },
+ {
+  "dir": "local-xialingguo-ip",
+  "name": "xialingguo-ip",
+  "description": "夏林果真人 IP 封面设计 Skill；调用后先通过一问一答收集标题、风格、视觉重点、真人姿势和素材，再为 AI、Web 出海与效率类内容生成封面。",
+  "category": "其他本地安装",
+  "sub_skills": 1,
+  "files_total": 12,
+  "files_text": 3,
+  "size_mb": 3.36,
+  "text_kb": 17,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "mobile_video_phone_delivery",
+  "name": "mobile_video_phone_delivery",
+  "description": "Phone-ready video delivery",
+  "category": "自研/系统学习",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 2,
+  "size_mb": 0.01,
+  "text_kb": 6,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "muse_daily_video_generation",
+  "name": "muse_daily_video_generation",
+  "description": "Muse Daily Video Generation",
+  "category": "自研/系统学习",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 2,
+  "size_mb": 0.01,
+  "text_kb": 7,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "named_scope_only_editing",
+  "name": "named_scope_only_editing",
+  "description": "Named Scope Only Editing",
+  "category": "自研/系统学习",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 2,
+  "size_mb": 0.01,
+  "text_kb": 10,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "recovered-skill-notes",
+  "name": "recovered-skill-notes",
+  "description": "Recovered skill notes",
+  "category": "自研/系统学习",
+  "sub_skills": 1,
+  "files_total": 9,
+  "files_text": 8,
+  "size_mb": 0.01,
+  "text_kb": 9,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "telegram_watchdog_timecheck",
+  "name": "telegram_watchdog_timecheck",
+  "description": "Telegram Watchdog Time Check",
+  "category": "自研/系统学习",
+  "sub_skills": 1,
+  "files_total": 3,
+  "files_text": 2,
+  "size_mb": 0.0,
+  "text_kb": 5,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ },
+ {
+  "dir": "x_post_fetch",
+  "name": "x_post_fetch",
+  "description": "Read X Posts and Threads",
+  "category": "自研/系统学习",
+  "sub_skills": 1,
+  "files_total": 2,
+  "files_text": 2,
+  "size_mb": 0.0,
+  "text_kb": 4,
+  "license": [],
+  "source_urls": [],
+  "sub": []
+ }
+]

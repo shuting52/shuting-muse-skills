@@ -1,0 +1,23 @@
+name: external_real_generation_routing
+title: External Real Generation Routing
+description: Route a request for a temporary or external website with real generation, a Muse login, or generation outside a space to a backend that truly generates, instead of leading with a copy prompt page. 空间外真生成、临时网站、登录 Muse、不要复制提示词时用。
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:f706f308-fa5d-4bec-b896-9c2e75bae24c
+  - message:efa00261-1357-4ae5-be79-a5536226af22
+  - message:fb8f1ac5-a880-435c-912e-2e32b1fdcf96
+  - message:49c9cc9b-09c9-4869-b32c-e778f8ea9d4f
+  - message:3bdd5d9b-5ad7-436f-a0af-e438f8438ab0
+  - message:5937bc20-5ca4-4b2b-8dea-3f7ecd31cd27
+  measurement:
+    proxy_metric_id: external_generation_downgrade_correction_rate
+    success_criterion: Within 14 days, every request for real generation outside a space is answered first with the generation backend routes and their cost and account risk, any example the user names is investigated before a limit is repeated, and zero replies lead with a copy prompt downgrade that draws a user correction.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-18 the user asked for a temporary website to play with in the browser (message:f706f308). The reply led with a static page whose generate button would copy a prompt, she corrected it with I want real generation (message:efa00261), then asked whether it could only be played with inside the canvas space (message:fb8f1ac5), then proposed a site with a fresh Muse login and called the assistant rigid for not building it (message:49c9cc9b), then asked how other people manage it (message:3bdd5d9b) and supplied the repository herself (message:5937bc20). Only then was that example investigated and shown from its own README to be local software driving account sessions, with its own unauthorized use and account closure warning. The failure was routing order, not the underlying limit: the downgrade came first, the limit was repeated, and the named example was checked last. Skill search found no skill covering generation outside a space, a Muse login for an external site, or the copy prompt downgrade, and connector search found no Muse login or external generation connector. The shipped spaces and artifacts docs cover publishing rules but not this choice, so one new managed skill is added and nothing is merged or retired. The nine needs-review recovered skills were left marked, none covers this routing, and no amendment was marked for review. The opaque exec, browser, write, edit, and video failures in what-went-wrong carry no root cause and yield no change.'
+  review_after: 2027-01-02T00:00:00+00:00
+  reviewed_at: 2026-12-19T00:00:00+00:00

@@ -1,0 +1,10 @@
+name: local_dance_video_ref2v
+title: 参考舞蹈视频 Ref2V 舞蹈视频
+description: 按上传或链接的参考舞蹈视频的舞种、节奏/速度与流畅度，用 ref2v（reference-to-video）生成竖屏短舞蹈视频；无参考时按用户选择编舞，支持多段续接、舞者形象锁定与成片合成。触发语：舞蹈视频、参考舞蹈、跳舞视频、dance-video-ref2v、ref2v。
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

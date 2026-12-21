@@ -1,0 +1,10 @@
+name: local_female_portrait_director
+title: 女性人像导演
+description: 把少量女性人像参数扩展成结构化、可直接复制的 AI 生图提示词（锁定参数+导演扩写+五段最终提示词+负面约束），或按授权参考图直接生成图片：20 款风格（清新生活、都市时尚、古风仙侠、港风复古、法式慵懒、新中式、运动、旅行、影棚、东方丰韵、冷艳仙侠、明艳古风、超写实特写、贵妇水光妆、黑珍珠暗金 CCD、活力软 CCD、冷白清透 CCD、低调电影感、电商试穿、纯欲曲线），另有 7 款气质叠加层。触发语：女性人像、人像导演、写真提示词、female-portrait-director、古风写真、CCD 写真、电商试穿、直接出图。
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

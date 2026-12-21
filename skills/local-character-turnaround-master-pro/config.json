@@ -1,0 +1,32 @@
+{
+  "skill_name": "三视图角色设定大师 PRO",
+  "version": "3.0",
+  "default_mode": "ultimate_character_sheet",
+  "modules": [
+    "character_dna",
+    "identity_lock",
+    "main_view_normalization",
+    "turnaround_engine",
+    "outfit_structure",
+    "expression_action",
+    "gaze_diversity",
+    "realism_material",
+    "consistency_qa",
+    "prompt_compiler"
+  ],
+  "default_layout": {
+    "upper": [
+      "FRONT",
+      "SIDE",
+      "BACK"
+    ],
+    "lower": "3x3_expression_grid"
+  },
+  "priority_order": [
+    "reference_identity",
+    "character_consistency",
+    "outfit_consistency",
+    "structural_accuracy",
+    "style_decoration"
+  ]
+}

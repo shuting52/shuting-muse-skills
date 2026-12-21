@@ -1,0 +1,68 @@
+{
+  "default_voice": "my_voice",
+  "drive_base_dir": "/content/drive/MyDrive/rvc_singing",
+  "style_presets": {
+    "natural_gentle": {
+      "label": "自然柔和版（适合同性别干净抒情导唱，保留细腻情绪，配伴奏自然贴耳）",
+      "guide_preprocess": "none",
+      "rvc": {
+        "f0_method": "rmvpe",
+        "index_rate": 0.45,
+        "protect": 0.5,
+        "volume_envelope": 0.85,
+        "f0_autotune": false
+      },
+      "post_af": "highpass=f=85,agate=threshold=-40dB:ratio=3.0:attack=6:release=120,treble=g=-2.0:f=5500,alimiter=limit=0.92"
+    },
+    "solid_debreathed": {
+      "label": "实声去气声版（压掉原唱换气与说话底子虚气声，干声扎实清晰）",
+      "guide_preprocess": "highpass=f=95,agate=threshold=-30dB:ratio=4:attack=6:release=110,acompressor=threshold=-22dB:ratio=2.8:attack=8:release=100:makeup=2.5,equalizer=f=450:t=q:w=0.9:g=3.5,equalizer=f=1200:t=q:w=1.2:g=2.0,treble=g=-8:f=3400",
+      "rvc": {
+        "f0_method": "rmvpe",
+        "index_rate": 0.25,
+        "protect": 0.5,
+        "volume_envelope": 0.9,
+        "f0_autotune": false
+      },
+      "post_af": "highpass=f=85,agate=threshold=-38dB:ratio=3.5:attack=6:release=120,equalizer=f=300:t=q:w=1.0:g=2.0,equalizer=f=1300:t=q:w=1.2:g=1.5,equalizer=f=7000:t=q:w=1.0:g=-1.5,treble=g=-3.0:f=5000,alimiter=limit=0.92"
+    }
+  },
+  "voices": {
+    "my_voice": {
+      "display_name": "我的默认音色（请在本地/Drive 填入你自己的或获授权模型）",
+      "gender": "female",
+      "architecture": "RVC v2 / 40kHz / HiFi-GAN / contentvec",
+      "model_pth": "models/my_voice/model.pth",
+      "model_index": "models/my_voice/model.index",
+      "embedder_model": "contentvec",
+      "target_f0_hz": 295.0,
+      "max_safe_p95_hz": 550.0,
+      "default_style": "natural_gentle",
+      "notes": "默认柔和清亮女声参数模板；替换为你的真实 .pth 和 .index 路径即可开箱直出。若为说话素材训的模型，建议女声抒情用 natural_gentle、原唱气声重用 solid_debreathed。"
+    },
+    "female_alto_template": {
+      "display_name": "中低音/御姐女声模板",
+      "gender": "female",
+      "architecture": "RVC v2 / 40kHz or 48kHz / HiFi-GAN / contentvec",
+      "model_pth": "models/{{VOICE_ID}}/{{MODEL_NAME}}.pth",
+      "model_index": "models/{{VOICE_ID}}/{{INDEX_NAME}}.index",
+      "embedder_model": "contentvec",
+      "target_f0_hz": 245.0,
+      "max_safe_p95_hz": 490.0,
+      "default_style": "solid_debreathed",
+      "notes": "适合声线偏醇厚偏低的女声 RVC 模型，自动定调会将中位对齐至 ~245 Hz。"
+    },
+    "male_tenor_template": {
+      "display_name": "流行男声模板",
+      "gender": "male",
+      "architecture": "RVC v2 / 40kHz or 48kHz / HiFi-GAN / contentvec",
+      "model_pth": "models/{{VOICE_ID}}/{{MODEL_NAME}}.pth",
+      "model_index": "models/{{VOICE_ID}}/{{INDEX_NAME}}.index",
+      "embedder_model": "contentvec",
+      "target_f0_hz": 165.0,
+      "max_safe_p95_hz": 360.0,
+      "default_style": "solid_debreathed",
+      "notes": "适合流行男声 RVC 模型；若导唱是女声，auto 变调会自动下移至男声舒适音区。"
+    }
+  }
+}

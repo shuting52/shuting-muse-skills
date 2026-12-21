@@ -1,0 +1,27 @@
+name: face_swap_variant_discipline
+title: Face Swap Variant Discipline
+description: Keep face swap and identity fixes consistent across every parallel space or app that carries the same feature, so a fix claimed complete is fixed everywhere the user can test it.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-60232906
+  - assistant-msg-34a94446
+  - assistant-msg-c43f2260
+  - assistant-msg-911fb7be
+  - assistant-msg-fa21af6b
+  - assistant-msg-f0938555
+  - assistant-msg-aa87ce97
+  - skill_inventory:local_face_lock@bc3c85a291b9bb2a19c6228e2e17ddb33bc8612407e3d01d80a98c521784daba
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  measurement:
+    proxy_metric_id: face_swap_fix_repeat_report_rate
+    success_criterion: Within 14 days every face swap fix is applied to all live parallel variants and no fix claimed complete is followed by a repeat wrong face report for a variant that was left unpatched.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-11-07 the same face swap demand was corrected three times in one day. The user reported the face was not the avatar face (assistant-msg-60232906), then clarified she had tested in the AI face swap space (assistant-msg-34a94446). The repair of a face crop close up plus itemized feature lock plus verify and redo had only gone into the reference photo portrait space (assistant-msg-fa21af6b) while the AI face swap space was untouched and its avatar predated the virtual avatar decision, so the same repair had to be applied again to the second space (assistant-msg-f0938555). The mechanism is parallel variants with divergent pipelines and a stale per space identity source, plus no fix propagation checklist. The system app creation skill covers extending an existing app rather than creating a parallel one, but the user explicitly ordered a fresh space, so parallel variants exist by her direction. The local face lock skill covers media image generation identity locking, not artifact spaces with per space stored avatar state, and it is unmanaged in the inventory so this loop cannot update it. A new managed skill fills the gap between them. Consolidation was re-tested first across the 13 active learned skills by reading the portrait trio and the video quartet: female portrait director expands parameters into one five paragraph prompt, prompt generator turns one description into six varied prompts, and image prompt reverse goes from image to prompt, so they differ in direction; red heel, comedy dialogue, dance ref2v and phone delivery are distinct fixed template, script plus TTS plus ffmpeg pipeline, ref2v generator and phone encoding methods, so no safe merge exists and merging would trade specific methods for a vaguer skill. The buildfyio cron failures are a known user blocked payment state, the ideas objective failures target system prompts this loop cannot change, and the subagent token cap truncations are provider errors, so none of those yields a proposal.'
+  review_after: 2026-11-22T00:48:26.543097+00:00
+  reviewed_at: 2026-11-08T00:48:26.543097+00:00
+  run_id: sirun_5d4f481627014341bda798f402fe29e6

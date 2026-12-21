@@ -1,0 +1,22 @@
+{
+  "image": {
+    "requested_model": "GPT Image 2.6",
+    "quality": "highest_available",
+    "verified": false,
+    "price_per_image": null
+  },
+  "video": {
+    "provider": "LibTV MCP",
+    "requested_model": "MAGI-2",
+    "requested_resolution": "1080P",
+    "music": true,
+    "verified": false,
+    "price_per_second": null
+  },
+  "postproduction": {
+    "tool": "FFmpeg",
+    "verified": false
+  },
+  "allow_automatic_model_substitution": false,
+  "credentials_in_package": false
+}

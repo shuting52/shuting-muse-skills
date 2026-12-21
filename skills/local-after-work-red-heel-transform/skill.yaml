@@ -1,0 +1,10 @@
+name: local_after_work_red_heel_transform
+title: 下班红色高跟鞋职业装变装视频
+description: 都市女性职业装下班变装竖屏短视频：8-12秒、9:16，红色尖头高跟鞋鞋尖遮挡转场，输出分镜、中英文提示词、负面提示词、生成参数与发布包装。触发语：下班变装、红色高跟鞋、职业装变装、after-work-red-heel-transform。
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true
