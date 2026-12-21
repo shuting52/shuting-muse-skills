@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "axis": "mechanisms",
+  "description": "轴4 印刷机制。一次只用一种主导机制，禁止 AM+grain+scratch+coffee 叠加。每条含何时用/何时输/硬规则/在 prompt 里的痕迹写法。",
+  "default": "am_halftone",
+  "mechanisms": [
+    {
+      "id": "am_halftone",
+      "name": "粗 AM 半调",
+      "physics": "点坐固定网格，间距不变、面积变",
+      "wins": ["摄影阶调", "墙面", "要看得见的印刷语言"],
+      "loses": ["微字会 banding", "雾渐变会 banding"],
+      "rules": {
+        "angle": {"single": "45°（最不显网格）", "duo": "两色差 ≥30°（椭圆点 60°）", "forbid": "禁止两版同角，除非用户点名 Pop 干涉"},
+        "dot_shape": [
+          {"shape": "round", "use": ["人像", "皮肤", "通用默认"], "warn": "暗部易 plugging，暗调 70–90% 网留气孔"},
+          {"shape": "elliptical", "use": ["平网", "渐变更顺"], "forbid": "不适合肤色，会出条纹"},
+          {"shape": "line", "use": ["Riso", "报纸编辑感"], "note": "9:16 压缩后比圆点稳"},
+          {"shape": "square", "use": ["粗网", "zine", "图形"], "note": "中调不关键时用"}
+        ],
+        "paper": "高光 0–8% 直接 knockout 到纸，不要浅灰假高光，不要噪声填满；可见纸 25–55%",
+        "dark": "主墨禁止大面积 100% 平铺（会糊会蹭），用 70–90% 网；人像压暗调保高光纸白"
+      },
+      "prompt_hint": "coarse AM dots, clear angle, paper knockouts in highlights, open shadows"
+    },
+    {
+      "id": "one_bit_atkinson",
+      "name": "1-bit Atkinson",
+      "physics": "误差扩散，故意丢约 25% 误差，高反差",
+      "wins": ["字主导", "图形", "社媒压缩", "Mac 印刷清晰度"],
+      "loses": ["细腻皮肤", "平滑雾"],
+      "rules": {
+        "screen": "screening=none；结构边保持硬",
+        "subject": "字即物或高反差图形时最有力"
+      },
+      "prompt_hint": "1-bit Atkinson threshold, hard edge, no screening in texture"
+    },
+    {
+      "id": "photogram_stencil",
+      "name": "光影剪影 / 孔版平阶",
+      "physics": "连续调压成 2–3 个实地色阶，无点",
+      "wins": ["构成简洁", "波兰海报风格", "远距墙面"],
+      "loses": ["需要皮肤/织物层次"],
+      "rules": {
+        "levels": "2–3 平版，桥接岛屿",
+        "type": "字实地",
+        "path": "构图简洁时选这一档"
+      },
+      "prompt_hint": "2-3 flat values, hard photogram silhouette, solid type"
+    },
+    {
+      "id": "letterpress_relief",
+      "name": "凸版 / 木活字",
+      "physics": "压力+专色；大实地会「咸」（露纸牙）",
+      "wins": ["字即物", "请柬/封面", "标题作为锁版"],
+      "loses": ["连续调摄影"],
+      "rules": {
+        "type": "字凸起；kiss=墨坐纸面，bite=1–2px 边缘增墨+字怀微填",
+        "forbid": "禁止投影冒充凸版；禁止假大实地",
+        "multi": "木活字与小金属字不要同一墨压"
+      },
+      "prompt_hint": "letterpress relief, kiss impression, no fake dropshadow"
+    },
+    {
+      "id": "torn_paper_collage",
+      "name": "撕纸拼贴层叠",
+      "physics": "纸层叠压：纸底 / 专色场 / 半调主体三层；撕纸边揭示或分区，专色场与信息卡分层",
+      "wins": ["产品功能页", "社媒横幅", "叙事性海报", "有意不完美的编辑感", "三层结构性构图"],
+      "loses": ["需要绝对干净的印厂级边线", "极细信息排版（信息卡另层处理）", "连续调照片主导"],
+      "rules": {
+        "layers": "三层必在：纸底(Ground) + 大面积专色场 + 前景黑白半调主体；信息卡可与纸底同层",
+        "torn_edges": "撕纸边 1–2 道，只用于揭示或分区，禁止撒满；撕边方向与主体走向一致",
+        "registration": "允许 ≤1mm 套印错位（肉眼可察但结构不裂）",
+        "imperfections": "新闻纸颗粒 + 轻微复印噪点 + 轻微油墨不均，一次最多两类，禁止 grain+scratch+咖啡渍三连",
+        "image_layer": "图像层粗粝：高反差编辑摄影再制，阴影是清晰可见的粗 AM 新闻纸网点，不用磨皮渐变",
+        "info_layer": "信息层清醒：留白、稳定网格、清楚层级、一个明确焦点；禁碎片字堆满卡片",
+        "intensity": "强度 1–5：默认 2（大留白、单撕边、无碎片字）；≥4 才允许重复短语碎片或纵向撕裂",
+        "type": "信息卡上粗新怪诞无衬线（Grotesk），标题 ≤6 字/词，正文实地不加网"
+      },
+      "prompt_hint": "torn-paper collage, three layers, spot-color field + screened B/W subject, 1-2 torn edges as reveal, ≤1mm registration drift, newsprint grain, rough image layer / calm info card"
+    },
+    {
+      "id": "paper_cut_collage",
+      "name": "剪纸拼贴",
+      "physics": "实色剪纸层叠：刀口轮廓，细节全靠白色负空间镂空刻画，深度只靠层层交错；无网点无投影",
+      "wins": ["群像民俗母题", "节庆与生肖", "窗花感", "东方克制", "干净利落"],
+      "loses": ["连续调摄影阶调", "皮肤织物层次", "微字（信息卡另层处理）"],
+      "rules": {
+        "layers": "两层必在：暖白纸底(Ground) + 群像剪纸层；信息卡可与纸底同层（下方暖白卡）",
+        "cutout": "细节全靠白色负空间镂空，镂空处必露纸色；镂空是唯一细节语言，禁描边",
+        "group": "群像成员层层交错，成员间留纸缝；至多一枚例外成员整枚用跳色（≤群像十分之一，边缘或角落，全图唯一高饱和亮色）；至多一枚低饱和点缀（基底色 Mist 浅阶，禁新色相）",
+        "edges": "剪纸刀口平滑流畅（窗花刀口）；撕边至多一道，只用于分区或揭示",
+        "depth": "禁微 3D、塑料投影、渐变、网点；层间深度只靠形状交叠与镂空",
+        "type": "信息卡粗无衬线实地，标题 ≤6 字，副题 ≤10 字；除标题副题外零文字零标点（标点仅逗号句号）；CJK 校对失败则后期上字",
+        "paper": "皮宣质感，纤维纹理极轻，当代纸不做旧"
+      },
+      "prompt_hint": "layered paper-cut silhouettes on warm-white pi-xuan paper, white negative-space cutout details, knife-smooth edges, one jump-color member at edge or corner, info card below, no screening, no drop shadows"
+    },
+    {
+      "id": "film_stack",
+      "name": "胶片叠层",
+      "physics": "加网胶片叠在一起，粗网本身是图形",
+      "wins": ["字图一体", "展览", "要深度但不加第三墨"],
+      "loses": ["信息海报可读性（慎用）"],
+      "rules": {
+        "motion": "不规则宽边框住拼层；重叠网角必须是选择",
+        "limit": "tape/拼缝最多一处",
+        "note": "Weingart 语法，勿把人名 / 风格名写进 prompt"
+      },
+      "prompt_hint": "screened film layers stacked, crossing angles chosen, one tape seam"
+    },
+    {
+      "id": "polka_field",
+      "name": "波普单元场",
+      "physics": "同一种视觉单元（实心圆点 / 细弧网 / 镜面重复）全幅连续生成，无中心、无消失点；单元同时覆盖主体与环境，主体边界被持续消解",
+      "wins": ["波普艺术", "艺术展览海报", "无中心整体", "强图形性封面"],
+      "loses": ["多栏信息阅读", "传统焦点构图", "摄影阶调"],
+      "rules": {
+        "unit": "机制内三选一：波点消融（实心圆点仅 2–3 级大小、同族同形同色、密度极高空隙极少）；无限细网（细小弧线连续连接、远看色雾近看线性单元）；镜屋延展（同单元镜面反射延展的无限回响、图形清晰禁模糊成噪点）",
+        "surface": "主体表面必须被单元完整吞没，禁止大块光滑素面；单元爬上主体、穿过主体并漫出边缘",
+        "color": "全图 ≤3 色（底色 / 主色 / 点色）明确写 HEX；禁灰雾渐变、金属质感、霓虹",
+        "center": "无单一视觉中心；大型物形可居中但不得成为孤立主体",
+        "texture": "丙烯 / 珐琅厚实平涂或光滑彩漆，圆点边缘锐利、印刷图形清晰；禁水彩湿晕、摄影颗粒、真实照片纹理"
+      },
+      "prompt_hint": "one repeating visual unit field covering subject and environment, no center, flat hard-edged dots or fine line nets or mirror echo, ≤3 colors with HEX"
+    }
+  ],
+  "guardrails": [
+    "一次只用一种主导机制",
+    "禁止 AM + grain + scratch + 咖啡渍叠在一起",
+    "剪纸（paper_cut_collage）与撕纸（torn_paper_collage）是两种机制：剪纸=刀口+负空间镂空+无网点；撕纸=专色场+黑白半调主体+新闻纸颗粒；签名不混用",
+    "机制不是 AM 时：第 5 段改写为该机制的痕迹（1-bit 颗粒/硬阈值；平阶硬边；凸版压痕），不要仍写 coarse AM",
+    "Riso 是印刷机，Halftone 是加网，不要把两个词当可互换滤镜名",
+    "切换机制时读 docs/DESIGN.md 的机制输赢判定，并跑 validate_mechanism 检查引用一致"
+  ]
+}

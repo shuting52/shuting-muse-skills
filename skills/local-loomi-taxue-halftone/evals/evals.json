@@ -1,0 +1,240 @@
+{
+  "skill_name": "taxue-halftone",
+  "schema_version": 1,
+  "eval_prompt_contract": "Each eval: {id, prompt, style, assertions}. assertions assert the six-axes values + the tonal gate (can you name which ink / which angle-or-layer / where paper shows).",
+  "evals": [
+    {
+      "id": 1,
+      "style": "editorial",
+      "prompt": "用半调海报做一张关于凌晨便利店的竖版海报，文案是 still open。",
+      "assertions": {
+        "ratio": "3:4",
+        "mechanism": "am_halftone",
+        "ground": "ground_neutral_white",
+        "mode": "complementary_duotone",
+        "ink_hexes": ["#2148B8", "#C65F38"],
+        "theme_roles": ["acc: main scene+headline", "accent: one object or overprint"],
+        "volume": "image_lead",
+        "behavior": "still",
+        "empty_paper_range": [25, 55],
+        "tonal_gate": "can name the ink, the angle, and where paper shows"
+      }
+    },
+    {
+      "id": 2,
+      "style": "polish",
+      "prompt": "把「孤独」做成一张单墨高反差剪影海报，无字。",
+      "assertions": {
+        "ratio": "3:4",
+        "mechanism": "photogram_stencil",
+        "ground": "ground_cool_gray",
+        "mode": "pure_one_ink",
+        "ink_hexes": ["#30343A"],
+        "volume": "type_lead",
+        "behavior": "still",
+        "empty_paper_range": [35, 55],
+        "tonal_gate": "2-3 flat values, hard silhouette, no fine screen"
+      }
+    },
+    {
+      "id": 3,
+      "style": "swiss",
+      "prompt": "做一张 16:9 的摄影展海报，红色摄影主体 + 黑色正文。",
+      "assertions": {
+        "ratio": "16:9",
+        "mechanism": "am_halftone",
+        "ground": "ground_neutral_white",
+        "mode": "chromatic_plus_black",
+        "ink_hexes": ["#C83232", "#30343A"],
+        "volume": "image_lead",
+        "behavior": "horizon",
+        "empty_paper_range": [40, 60],
+        "tonal_gate": "photo screened, type solid, white paper, calm grid"
+      }
+    },
+    {
+      "id": 4,
+      "style": "riso_zine",
+      "prompt": "做一张 3:5 的独立刊物封面，极疏空纸，绿色主墨。",
+      "assertions": {
+        "ratio": "3:5",
+        "mechanism": "am_halftone",
+        "ground": "ground_pale_beige",
+        "mode": "complementary_duotone",
+        "ink_hexes": ["#008A4B", "#63365F"],
+        "volume": "image_lead",
+        "behavior": "still",
+        "empty_paper_range": [70, 90],
+        "tonal_gate": "substantial empty paper, small subject, quiet type-off"
+      }
+    },
+    {
+      "id": 5,
+      "style": "filmstack",
+      "prompt": "做一张字图一体的展览海报，深蓝+安全橙叠印。",
+      "assertions": {
+        "ratio": "3:4",
+        "mechanism": "film_stack",
+        "ground": "ground_neutral_white",
+        "mode": "overprint_duotone",
+        "ink_hexes": ["#263E99", "#E55D2B"],
+        "volume": "balanced",
+        "behavior": "densify",
+        "empty_paper_range": [20, 40],
+        "tonal_gate": "type+photo share one stack, chosen crossing angles"
+      }
+    },
+    {
+      "id": 6,
+      "style": "archival",
+      "prompt": "做一张植物档案内页，绿墨主体 + 黑墨图注。",
+      "assertions": {
+        "ratio": "3:4",
+        "mechanism": "am_halftone",
+        "ground": "ground_pale_beige",
+        "mode": "chromatic_plus_black",
+        "ink_hexes": ["#008A4B", "#30343A"],
+        "volume": "balanced",
+        "behavior": "still",
+        "empty_paper_range": [30, 50],
+        "tonal_gate": "archival plate, one image plate, multi-column captions"
+      }
+    },
+    {
+      "id": 7,
+      "style": "imperfect_collage",
+      "prompt": "用不完美印刷拼贴做一张竖版海报：城市夜归，深夜两点的街，标题「凌晨两点的街」。",
+      "assertions": {
+        "ratio": "3:4",
+        "mechanism": "torn_paper_collage",
+        "ground": "ground_warm_white",
+        "mode": "chromatic_plus_black",
+        "ink_hexes": ["#1DA1F2", "#141414", "#F7B500"],
+        "theme_roles": ["primary: large spot field+image base", "accent: B/W halftone subject+title", "jump: small highlight ≤5% not in subject structure"],
+        "volume": "balanced",
+        "behavior": "still",
+        "empty_paper_range": [30, 55],
+        "tonal_gate": "name the spot layer, the torn edge, and where paper shows"
+      }
+    },
+    {
+      "id": 8,
+      "style": "dot_dissolve",
+      "prompt": "用点阵解构海报做一张竖版艺术海报，主题是「季风的边界」，主标题「季风」。",
+      "assertions": {
+        "ratio": "3:4",
+        "mechanism": "am_halftone",
+        "ground": "ground_neutral_white",
+        "mode": "complementary_duotone",
+        "ink_hexes": ["#63365F", "#C83232"],
+        "theme_roles": ["primary: subject dot matrix + CN headline", "accent: subtitle, one object or one overprint crossing"],
+        "volume": "balanced",
+        "behavior": "dissipate",
+        "empty_paper_range": [30, 55],
+        "tonal_gate": "can name the two plates, their angles, the overprint accent and where paper shows; type solid not screened, dots dissipate, punctuation comma and period only"
+      }
+    },
+    {
+      "id": 9,
+      "style": "paper_cut_group",
+      "prompt": "用中式剪纸做一张竖幅海报，主题「鱼跃龙门」，群像是鲤鱼群。",
+      "assertions": {
+        "ratio": "3:4",
+        "mechanism": "paper_cut_collage",
+        "ground": "ground_warm_white",
+        "mode": "chromatic_plus_black",
+        "ink_hexes": ["#30343A", "#C41E3A"],
+        "theme_roles": ["primary: paper-cut group silhouettes", "accent: one jump-color member, ≤1/10 of the group, at edge or corner"],
+        "volume": "image_lead",
+        "behavior": "still",
+        "empty_paper_range": [35, 60],
+        "tonal_gate": "can name the cut layer, the negative-space cutouts, the one jump member and where paper shows; no screening, no drop shadows"
+      }
+    },
+    {
+      "id": 10,
+      "style": "paper_cut_halftone",
+      "prompt": "用点阵剪纸做一张竖幅海报，主题「山外有山」，群像是层叠山峦，用色倾向主色底色跳色三色。",
+      "assertions": {
+        "ratio": "3:4",
+        "mechanism": "am_halftone",
+        "ground": "ground_warm_white",
+        "mode": "chromatic_plus_black",
+        "ink_hexes": ["#30343A", "#A68A64"],
+        "theme_roles": ["primary: paper-cut group silhouettes built from coarse round dots 70-90%, highlights knock out to paper", "accent: at most one muted jump-color member, ≤1/10 of the group, at edge or corner"],
+        "volume": "image_lead",
+        "behavior": "still",
+        "empty_paper_range": [40, 65],
+        "tonal_gate": "can name the main plate at 45 degrees, the jump plate offset ≥30 degrees, and where paper shows; interiors are dots never flat fill, no 100% solids, one 1mm misregistration as natural press error"
+      }
+    },
+    {
+      "id": 11,
+      "style": "aizome",
+      "prompt": "用蓝染做一张竖版艺术海报，主题是「守夜人」，主标题「守夜」，副标题「灯亮着的地方就是岸」。",
+      "assertions": {
+        "ratio": "3:4",
+        "mechanism": "photogram_stencil",
+        "ground": "ground_pure_white",
+        "mode": "overprint_duotone",
+        "ink_hexes": ["#1E3A64", "#2148B8"],
+        "theme_roles": ["primary: subject indigo flat-value silhouette + CN headline", "accent: subline, one local object or one overprint crossing; deepest indigo from overprint, not a third ink"],
+        "volume": "balanced",
+        "behavior": "dissipate",
+        "empty_paper_range": [35, 55],
+        "tonal_gate": "can name the pure white #FFFFFF plane, the two indigo/cobalt plates, the overprint deepest indigo, and where the white shows; dye tonal depth is flat values never halftone dots, dye speckle and hatch live only inside blue shapes, no aging, no floating lines, only headline+subline text"
+      }
+    },
+    {
+      "id": 12,
+      "style": "tribute",
+      "prompt": "用经典致敬做一张概念海报，风格来源是包豪斯年代美学，主题是「秩序」。",
+      "assertions": {
+        "ratio": "3:4",
+        "mechanism": "am_halftone",
+        "ground": "ground_warm_white",
+        "mode": "overprint_duotone",
+        "ink_hexes": ["#30343A", "#C65F38"],
+        "theme_roles": ["primary: monumental bold headline + tiny subject structure", "accent: one echo block / one graphic / one overprint crossing, tuned to the visual source"],
+        "volume": "type_lead",
+        "behavior": "still",
+        "empty_paper_range": [40, 60],
+        "tonal_gate": "can name the monumental headline vs tiny subject scale contrast, the large upper emptiness, the duotone overprint deepening on uncoated paper, the fine AM halftone with slight fade and one misregistration; source translated as motif not reproduced; Chinese line carries meaning, English echo smaller, no extra text, no QR/watermark/logo/mockup"
+      }
+    },
+    {
+      "id": 13,
+      "style": "polka",
+      "prompt": "用波普波点做一张艺术展览海报，主题是「庄周梦蝶」，主体是蝴蝶。",
+      "assertions": {
+        "ratio": "3:4",
+        "mechanism": "polka_field",
+        "ground": "ground_neutral_white",
+        "mode": "complementary_duotone",
+        "ink_hexes": ["#30343A", "#C83232"],
+        "theme_roles": ["primary: simplified subject + large areas", "accent: the repeating dot unit + one short line of copy"],
+        "volume": "image_lead",
+        "behavior": "field",
+        "empty_paper_range": [5, 20],
+        "tonal_gate": "can name the one repeating unit covering subject and environment, the dissolved subject boundary, the ≤3 HEX colors, the absence of a single visual center; unit is structure not decoration; hard-edge flat fill, no gradients, no artist names, no dates"
+      }
+    },
+    {
+      "id": 14,
+      "style": "aizome_photogram",
+      "prompt": "用反俗套蓝染做一张蓝晒物影海报，物件是滑板，主题是城市运动之夜。",
+      "assertions": {
+        "ratio": "3:4",
+        "mechanism": "photogram_stencil",
+        "ground": "ground_pure_white",
+        "mode": "overprint_duotone",
+        "ink_hexes": ["#1E3A64", "#2148B8"],
+        "theme_roles": ["primary: deep indigo exposed field + title", "accent: one duty only — small English echo line or one washed edge"],
+        "volume": "image_lead",
+        "behavior": "still",
+        "empty_paper_range": [25, 40],
+        "tonal_gate": "can name the even indigo field, the white photogram silhouette as unexposed paper, the one cobalt duty, and where the water-wash speckle lives (blue zones and edges only, white silhouette absolutely clean); blue background white object form is the negative of the aizome master (white background blue object form); no folk tropes, no lotus, no water town, no window lattice, no blue-floral cloth pattern, no aged paper, no gradients"
+      }
+    }
+  ]
+}
