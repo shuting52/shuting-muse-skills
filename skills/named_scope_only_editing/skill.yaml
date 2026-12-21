@@ -1,0 +1,25 @@
+name: named_scope_only_editing
+title: Named Scope Only Editing
+description: Change only the surface the user named, build real features past a screenshot replica, apply material sent in a product chat to that product instead of a standalone demo, sweep sibling panels and preserve original package formats, and verify the finished loop from her entry point before reporting done, 照截图做完整功能，应用到现有产品不要演示版，面板穿帮全扫。
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:affa71f2-43f2-4498-b70c-eeb93a8f548c
+  - message:4bc0181e-021a-448e-87df-9eb4f4f7963d
+  - message:63bc527b-78f2-4bf0-826b-536835578af1
+  - message:b8dd7b42-bc1a-426c-9565-e0ff9b15bc87
+  - message:96617579-0ec4-403f-9872-9946ae319f33
+  - message:812d123c-93b5-4acd-8f07-865aeb18a583
+  measurement:
+    proxy_metric_id: screenshot_material_delivery_correction_rate
+    success_criterion: Within 14 days, across at least three screenshot, material, or repackage build tasks, zero deliveries claimed complete draw a user correction that features are missing beyond the picture, that material was built as a standalone demo instead of applied to the current product, or that a sibling panel or state she opened first is broken or unstyled.
+    window_days: 14
+  needs_review: false
+  rationale: 'Updated 2026-12-19 after the same completeness pattern repeated three times in one day despite this skill. A screenshot request for an app like an existing project (message:affa71f2) shipped a faithful picture with two switches and a preview, and she corrected it asking whether it should not have some features (message:4bc0181e), after which presets, themes, per area switches, dual preview, config import and export, and self check were added. Later in that same product chat she sent a full effect source document asking can you do this (message:63bc527b), it was assembled as a standalone demo app, and she corrected it saying she meant apply it to the WeChat assistant and to WeChat (message:b8dd7b42). Separately a reskinned input method package passed entry and image checks but failed to enable on her phone (message:96617579) because main atlases had been saved in a palette encoding the original package used only for small icons, and once enabled she found the symbol panel unstyled
+    (message:812d123c), where a stretched generic panel asset and host filled text styles had been missed, with three more sibling panel defects found only in a later self sweep. The existing skill taught sweeping a named surface, inventorying a source, and verifying her loop, but never said a screenshot is a floor with real features beyond it, never set the default target for material sent inside a product chat, and never required rendering every sibling panel or preserving per asset format in a repackaged bundle. This update adds exactly those gates and preserves the named surface limits. Consolidation rechecked by skill search for screenshot replica depth, material applied to an existing product, skin package panel sweep, and first release signing: this skill is the best match, android_compose_prepush covers Android build and entry checks without these target and depth rules, and no shipped skill covers them, so no new skill and no merge. The opaque exec, write, edit, nothing_to_do, and
+    video generation failures in what-went-wrong carry no root cause and yield no change. The nine needs-review recovered skills remain marked, none covers this, and no amendment was marked for review.'
+  review_after: '2027-01-02T00:00:00+00:00'
+  reviewed_at: '2026-12-19T00:00:00+00:00'

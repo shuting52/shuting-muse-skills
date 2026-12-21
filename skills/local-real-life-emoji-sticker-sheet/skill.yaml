@@ -1,0 +1,10 @@
+name: local_real_life_emoji_sticker_sheet
+title: 万能真人表情包贴纸生成
+description: 根据参考人物图片生成身份稳定、风格统一的真人社交表情包贴纸合集，支持3x3、4x4、5x5宫格，上班、外卖、可爱、搞怪、恋爱、日常、节日、社恐、打工人等主题，Y2K果冻、半透明、珍珠光泽风格，纯白背景，气泡文字准确。触发语：真人表情包、表情包生成、Y2K果冻表情、宫格表情包。
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

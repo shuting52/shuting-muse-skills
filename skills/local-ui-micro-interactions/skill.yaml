@@ -1,0 +1,10 @@
+name: local_ui_micro_interactions
+title: Local ui micro interactions
+description: UI 微交互提示词库：24 条可直接投喂 AI 的动效提示词（弹出菜单、卡片展开、抽屉、滑块、拖拽排序、飞入角标等）。当用户想要细腻的按钮/卡片/弹窗/抽屉/滑块/列表动效，或索要交互提示词、动效规格说明时触发。
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

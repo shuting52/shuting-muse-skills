@@ -1,0 +1,16 @@
+name: local_stickman_video_director
+title: 火柴人视频导演
+description: 把话题、需求、文章或脚本变成火柴人动画视频。导演模式先出经批准的分镜方案，再出每段约 10 秒的独立视频提示词；Autopilot 模式出带旁白、语义字幕、插画与微动画的本地成片，另有生存惊悚 B4 与琥珀 noir A6 路线。风格含经典极简、现代针织帽、史前手绘暗黑喜剧、治愈故事、历史卡通、复古电视。触发语：火柴人视频、火柴人导演、stickman、火柴人动画、无脸频道。
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true
+---
+name: directing-stickman-videos
+description: "Turn topics, requirements, articles or scripts into stickman videos. Director mode creates approved storyboards and standalone video prompts; Autopilot mode produces narrated, captioned illustration-and-micro-animation videos through configured generation tools and a local renderer. Also guide installation handoff, first use and setup of this specific Skill."
+version: 1.0.0
+language: en
+category: video-generation

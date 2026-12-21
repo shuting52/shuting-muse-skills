@@ -1,0 +1,20 @@
+name: recovered_skill_notes
+title: Recovered skill notes
+description: Local skill notes preserved from the previous layout and awaiting review.
+category: Learning and customization
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: retired
+  needs_review: false
+  evidence_handles:
+  - /home/hatch/workspace/custom-skills/recovered-skill-notes/SKILL.md
+  - skill_inventory:recovered_skill_notes@67adf91e7d153c68909ad2f7d166c1f6b24a86efdcfe476d9147f95c72298cf2
+  measurement:
+    proxy_metric_id: recovered_notes_review_backlog
+    success_criterion: Within 14 days the retired placeholder is not read, cited, or re-proposed by any task, and no task outcome fails for lack of its content.
+    window_days: 14
+  rationale: 'The managed recovered-notes skill contains only boilerplate and zero guidance: its SKILL.md holds no methods, no evidence, and no connectors (''These files preserve earlier local learning. Some instructions may be unverified or out of date.''), and skill.yaml carries no content beyond identity fields. The review rule requires each recovered note to be published at its revision, folded into another document, or retired; there is nothing to publish or fold, so retirement is the honest resolution. Retiring removes an empty placeholder from active discovery while the file stays on disk. No other window finding maps to a managed document: the theme-switch/carousel misses are single-product (landezhaole) fixes with no managed Android-build doc to update, the Hypit pipeline lessons rest on a single trial, and the deterministic hypotheses target other loops'' policies and system prompts, which this step cannot change.'
+  review_after: 2026-10-29T14:10:54.138320+00:00
+  reviewed_at: 2026-10-15T14:10:54.138320+00:00
+  run_id: sirun_bc4ef96347e9423eaa421384d2872c52

@@ -1,0 +1,26 @@
+name: local_muse_wechat_bot
+title: Muse WeChat Bot
+category: Communication
+description: 把 AI 本人接进微信当 bot 并保持长期在线可靠回复，适用于用户想在微信里直接与 AI 聊天时使用。
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: active
+  needs_review: false
+  evidence_handles:
+  - skill_inventory:local_muse_wechat_bot@1327178211c1622e8d20c12461724cd6894103ab54e90ffd4850c68459fc17fb
+  - assistant-msg-648b211d-745b-47c5-8d83-3ad73358018b
+  - assistant-msg-e63fb08b-22d6-46a8-9655-ce3dc1802f9f
+  - assistant-msg-917a0bcd-387e-4f22-bf1a-39db51d8e77b
+  - MEMORY.md 2026-10-25 WeChat bot reliability
+  measurement:
+    proxy_metric_id: wechat_bot_reply_success_rate
+    success_criterion: Within 14 days at least 90 percent of WeChat messages receive exactly one reply, fixed queries reply within 5 seconds, and daemon gaps recover within 1 minute with only one supervisor running.
+    window_days: 14
+  rationale: Consolidation was reviewed first across the 12 active learned skills and no safe merge was found because the portrait prompt skills differ in direction and method, the video skills are distinct templates, and the design emoji and infrastructure skills differ in scope, so merging would trade specific methods for a vaguer skill and no retirement batch is proposed. The WeChat evidence instead shows a repeated reliability failure with a clear fix. On 2026-10-25 the daemon exited silently several times, a heredoc supervisor hid its process name and spawned 11 supervisors, the 21:46 delay was misread until timing showed the reply loop rather than the daemon, and a 43 second general reply was split into about 9 seconds of Hook wake plus about 34 seconds of agent work. The update preserves the existing bridge method and adds the file based idempotent supervisor, the tiered reply system, processed message dedup, the precursor versus cause distinction for proxy disconnects, and the verified coordinate and cache rules for fixed weather queries. The Android Compose prepush skill remains inside its measurement window until 2026-11-07 and is not re-proposed.
+  review_after: 2026-11-08T14:52:47.979225+00:00
+  reviewed_at: 2026-10-25T14:52:47.979225+00:00
+  run_id: sirun_36b77b0b45d3403dace6dbcb36450087

@@ -1,0 +1,10 @@
+name: local_universal_design_master
+title: 全域设计大师
+description: 全域视觉设计与AI生图大师：艺术字、Logo、品牌、情侣、姓氏、战队、封面、海报、头像、包装、场景、产品、人物、插画全域设计；默认先生成专业Prompt，再直接生成图片。模板 TD/LG/RM/ES/AV/PO，三个方案模式为商业高级版、创意艺术版、潮流视觉版。触发语：全域设计大师、做头像、做Logo、做海报、艺术字、姓氏头像、情侣头像、电竞战队、universal-design-master。
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

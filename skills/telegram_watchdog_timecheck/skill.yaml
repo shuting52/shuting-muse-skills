@@ -1,0 +1,19 @@
+name: telegram_watchdog_timecheck
+title: Telegram Watchdog Time Check
+description: Prevent false offline alarms by converting UTC times to Asia Shanghai time and cross checking the bot state file before reporting.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-d9d3d5ca
+  measurement:
+    proxy_metric_id: telegram_watchdog_false_alarm_rate
+    success_criterion: Within 14 days every watchdog report converts UTC times to Asia Shanghai time and cross checks the state file modification time before alerting, and no false offline alarm is reported from a misread time zone.
+    window_days: 14
+  needs_review: false
+  rationale: On 2026-12-02 the Telegram watchdog raised a false alarm at 2026-12-02T22:39Z because the worker read a UTC time as CST, while the 06:23 round was normal and online from 06:23:59 to 06:36 (assistant-msg-d9d3d5ca). The assistant identified this as the fourth occurrence and proposed converting to UTC plus 8 and cross checking the state file modification time, with user approval still pending for a cron change. A skill search for telegram watchdog timezone, scheduled job time conversion and cron worker time zone found only the scheduling skill and unrelated managed skills, so no existing skill teaches this check. Consolidation was rechecked across the 17 active learned skills and no safe merge exists, since the portrait and video skills differ by direction and method and the Android and scope skills cover different surfaces. The needs review local skills were left as they are, the Android Compose prepush skill remains inside its measurement window until 2026-12-12 and is not re-proposed, the deterministic handoff suppression hypotheses target system prompts outside this loop, and the 120 terminal tool failures carry only call ids with no root cause detail. This skill teaches the time conversion and state file cross check without changing the cron definition itself.
+  review_after: 2026-12-17T00:44:01.133166+00:00
+  reviewed_at: 2026-12-03T00:44:01.133166+00:00
+  run_id: sirun_e77eb37534f245d69049979f16ea68cf

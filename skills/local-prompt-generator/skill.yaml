@@ -1,0 +1,10 @@
+name: local_prompt_generator
+title: 万能提示词生成助手
+description: 把一句自由描述变成 6 个差异化高质量人像摄影提示词：锁定-随机双轨机制，人物特征全输出锁死一致，视角/动作/光线/穿搭/表情/后期风格六维度强制不重复。触发语：万能提示词、来6个、批量生成提示词、提示词批量、人像提示词、写真提示词、换6套拍法、给我几组提示词。
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  needs_review: true

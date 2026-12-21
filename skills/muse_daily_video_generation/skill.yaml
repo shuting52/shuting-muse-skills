@@ -1,0 +1,24 @@
+name: muse_daily_video_generation
+title: Muse Daily Video Generation
+description: Deliver the user's daily video as a finished generated file from locked reference images, with a matching first frame first and an honest plan for the generator fixed length.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - call_01a26034ba0075449bcf791922bebc55
+  - call_01a26035daf277d8932e2d8adf221373
+  - assistant-msg-f27deb0b-abc8-880a-9201-a1a38db54c32
+  - assistant-msg-01a2626c-51e7-7de1-9c9d-b4d249efd55a
+  - message:760e3fca-2474-4774-9388-31015c1cfb99
+  - sirun_ddb51b7adc21421b906bc92067bad8fc
+  measurement:
+    proxy_metric_id: generator_blocked_prompt_verbatim_resend_rate
+    success_criterion: Within 14 days, zero generator-blocked daily video prompts are resent verbatim, and every blocked prompt is retried only after the trigger is named and changed.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-10 the bar lip-sync video prompt was blocked twice and resent verbatim (media.generate_video call_01a26034 and call_01a26035), wasting two generations. The assistant later diagnosed the block as the prompt itself, most likely lip-sync to the named song Qing Tian (assistant-msg-f27deb0b), and the fix that worked on 2026-12-11 was to remove the song title and change to soft humming lip-sync, delivering an 11.12 second 720x1280 video. No managed skill taught this retry discipline: local-muse-video-replication references/pitfalls.md pitfall 3 says a named song will not sing the original, but it gives no never-resend-verbatim rule and no block diagnosis step, and muse_daily_video_generation had no block handling at all. This update adds a Recover from a generator block section to muse_daily_video_generation (managed, review_after 2026-11-25 expired, revision adcb15b5). Rejected candidates: the mall-gallery wardrobe jump is already covered by local-muse-video-replication Step 2 and Step 4 word-for-word outfit lock and by muse_daily_video_generation identity lock, so it is a failure to follow existing guidance, not a missing rule. The diehao 0.2.28 allowlist lesson is a single unconfirmed instance with CI still building in the window, so it does not yet support a skill change. The repeated handoff suppressions (relationships 10, memory 14, shopping 6, alignment 7, travel 6) are labelled policy and cadence, not skill guidance, and the 120 terminal tool failures carry only call ids with no root cause detail. Consolidation was rechecked by reading the video cluster (local-muse-video-replication, local-dance-video-ref2v, local-comedy-dialogue-video, local-after-work-red-heel-transform, muse_daily_video_generation, mobile_video_phone_delivery), the portrait and prompt cluster (local-female-portrait-director, local-prompt-generator, local-image-prompt-reverse, local-universal-design-master, local-real-life-emoji-sticker-sheet), the Android cluster (android_compose_prepush, android_crash_diagnosis, named_scope_only_editing) and local-ascs-free-proxy-node: each differs by trigger, method or surface, so no safe merge exists and no retirement is proposed.'
+  review_after: 2026-12-25T00:51:51.028972+00:00
+  reviewed_at: 2026-12-11T00:51:51.028972+00:00
+  run_id: sirun_55177bdcbc4d494eb2b35c36de87a05a

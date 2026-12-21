@@ -1,0 +1,23 @@
+name: mobile_video_phone_delivery
+title: Phone-ready video delivery
+description: Deliver a video that plays smoothly on a phone by diagnosing peak bitrate and keyframe gaps and re-encoding it with a capped peak, faststart indexing and phone compatible audio.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - MEMORY.md 2026-10-28 mobile video re-encode 23MB to 13.7MB at 3.6Mbps with 48kHz stereo audio
+  - assistant-msg-7ca88ef7-cd55-4da1-9d48-7eebc29e51a0 2026-11-02 peak bitrate diagnosis 9.1Mbps peak with only 4 keyframes and 24kHz mono audio, re-encoded to 3.47Mbps total and 5.6Mbps peak with 6 keyframes and 48kHz stereo audio
+  - assistant-msg-d6a17208-1cc6-4b32-8db5-47486c571bf8 30s summer video delivered at 3.32Mbps total and 3.99Mbps peak with 16 keyframes
+  - skill_inventory android_compose_prepush review_after 2026-11-07T14:08:34Z
+  - skill_inventory local_muse_wechat_bot review_after 2026-11-08T14:52:47Z
+  measurement:
+    proxy_metric_id: mobile_video_playback_stutter_rate
+    success_criterion: Within 14 days every video delivered for phone viewing meets the caps in this skill and no delivered video draws a repeat phone stutter report.
+    window_days: 14
+  needs_review: false
+  rationale: 'The same phone playback failure recurred with the same diagnosis. The 2026-10-28 entry records a 30 second video that stuttered on a phone and was fixed by single timeline re-encoding with the index moved to the front at 3.6Mbps and 48kHz stereo audio. The 2026-11-02 diagnosis repeated the pattern and made the mechanism explicit: average bitrate was not the cause, peaks of 9.1Mbps, only 4 keyframes in 10 seconds and 24kHz mono audio were, and the fix capped total bitrate at 3.47Mbps and peak at 5.6Mbps with 6 keyframes and 48kHz stereo audio. No existing skill covers this delivery step: a skill search for faststart, peak bitrate and keyframe handling returned only generation skills, and the comedy, dance, red heel and lapian skill bodies cover scripts, generation and analysis rather than phone playback encoding. This skill therefore changes the default from delivering a high peak original and repairing it after a stutter report to delivering a capped faststart phone version first. Consolidation was reviewed first across the 12 managed learned skills and no safe merge was found: the video skills are distinct templates for a fixed red heel prompt, a comedy script plus TTS plus ffmpeg pipeline and a ref2v dance generator, while the prompt skills differ in direction, with female portrait expanding parameters into one prompt, prompt generator producing six varied prompts and image prompt reverse going from image to prompt, so merging would trade specific methods for a vaguer general skill. The android compose prepush gaps around stale state, piped build exit codes and second fixes were not proposed because that skill remains inside its measurement window until 2026-11-07, and the wechat bot skill remains inside its window until 2026-11-08. The buildfyio cron failures were not turned into a skill because their blocking cause is an unpaid workspace needing an action only the user can take, and the deterministic suppressed handoff hypotheses target system prompts and policies that this loop cannot change.'
+  review_after: 2026-11-17T03:14:50.256159+00:00
+  reviewed_at: 2026-11-03T03:14:50.256159+00:00
+  run_id: sirun_fb5749b7907c431caa15a60de7d43a54
