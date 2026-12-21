@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.3.0",
+  "productName": "Ache life-to-comic skill",
+  "skillId": "ache-life-to-comic-skill",
+  "canonicalPackage": ".",
+  "designSystemVersion": "ache-design-system/1.6.0",
+  "onboardingVersion": "ache-onboarding/1.1.0",
+  "contextPackVersion": "ache-context/1.0.0",
+  "rendererVersion": "ache-monthly-renderer/2.4.0",
+  "assetContractVersion": "ache-visual-asset/1.2.0",
+  "themeSystemVersion": "ache-theme-system/1.0.0",
+  "defaultStyle": {
+    "id": "02-snow-pastel",
+    "lifecycle": "validated_preset"
+  },
+  "optionalStyles": [
+    "01-cloud-gouache",
+    "03-white-pencil",
+    "04-two-color-line",
+    "05-ink-watercolor"
+  ],
+  "adapters": {
+    "core": "portable_contract",
+    "codex": "native_capability_binding",
+    "workbuddy": "native_capability_binding",
+    "trae": "native_capability_binding",
+    "generic": "portable_contract"
+  },
+  "installation": {
+    "status": "local_installed_and_verified",
+    "fileCount": 54,
+    "backup": "created_outside_repository"
+  },
+  "verification": {
+    "automatedTests": {
+      "passed": 84,
+      "failed": 0
+    },
+    "desktopRender": "PASS",
+    "mobileRender": "PASS",
+    "requiredImages": "PASS",
+    "consoleErrors": "PASS",
+    "frameImageFit": "PASS",
+    "transparentComponents": "PASS",
+    "runtimeLayoutGuard": "PASS",
+    "readmeAssets": "PASS",
+    "yamlParse": "PASS",
+    "officialQuickValidate": "PASS"
+  },
+  "repository": {
+    "visibility": "public",
+    "status": "release_ready",
+    "url": "https://github.com/acheAIsuiyimen/ache-life-to-comic-skill",
+    "defaultBranch": "main",
+    "license": "PolyForm-Noncommercial-1.0.0"
+  }
+}

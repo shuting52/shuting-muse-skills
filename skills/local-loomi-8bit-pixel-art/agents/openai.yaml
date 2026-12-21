@@ -1,0 +1,4 @@
+interface:
+  display_name: "Abstract 8-bit Pixel Editorial"
+  short_description: "Create sparse pixel editorials with strong subject focus."
+  default_prompt: "Use $8bit-pixel-art with `create <brief>` or `fuse <uploaded image> <instruction>` for a sparse 3:5 abstract pixel composition; choose soft-edged paper mode or justified full-bleed mode, with no hard pasted rectangle."

@@ -1,0 +1,21 @@
+name: local_image_prompt_reverse
+title: 图生提示词反推
+description: 用户给一张图，要求反推提示词时调用，输出结构化 JSON 与自然语言提示词。
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  needs_review: false
+  measurement:
+    proxy_metric_id: reverse_prompt_provenance_label_rate
+    success_criterion: Within 14 days every reverse prompt carries its provenance label and source, and none is presented as an original prompt.
+    window_days: 14
+  evidence_handles:
+  - assistant-msg-9d0f9e05
+  - message:2fa6732b
+  - assistant-msg-3cf84330
+  rationale: On 2026-11-24 the assistant built a surname art space with 20 reverse-engineered prompts from 4 screenshots and presented them as usable (assistant-msg-9d0f9e05). The user asked where the prompts came from with no account logged in (message:2fa6732b). The assistant admitted the prompts were reverse-written from images and the screenshots never showed the original prompts (assistant-msg-3cf84330). The session then fetched 16 verbatim originals from her Jimeng account and marked the 20 reversed ones as reverse versions. The current skill only forbids inventing visible details and says nothing about provenance. Consolidation was rechecked across the portrait cluster and no safe merge exists.
+  review_after: 2026-12-09T01:30:34.349971+00:00
+  reviewed_at: 2026-11-25T01:30:34.349971+00:00
+  run_id: sirun_aab5514422364656a6dcd4c26b984acf
